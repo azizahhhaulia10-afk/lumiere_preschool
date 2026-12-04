@@ -1,0 +1,631 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kenali program Playgroup, Kindergarten A, dan Kindergarten B di Lumière Preschool.">
+<title>Programs | Lumière Preschool</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* =========================
+   PROGRAMS PAGE
+========================= */
+
+.programs-intro {
+    padding: 78px 0 55px;
+    text-align: center;
+}
+
+.programs-intro .container {
+    max-width: 850px;
+}
+
+.programs-intro h2,
+.program-section h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #26364A;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 8px 0 16px;
+}
+
+.programs-intro h2 em,
+.program-section h2 em {
+    color: #4D83DB;
+}
+
+.programs-intro p {
+    color: #52647A;
+    line-height: 1.9;
+    margin: 0 auto;
+    max-width: 760px;
+}
+
+.program-section {
+    padding: 72px 0;
+}
+
+.program-section:nth-of-type(even) {
+    background: #EAF4FF;
+}
+
+/* MAIN LAYOUT */
+
+.program-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 48px;
+    align-items: center;
+}
+
+.program-layout.reverse {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+}
+
+/* IMAGE AREA */
+
+.program-art {
+    min-height: 380px;
+    width: 100%;
+    border-radius: 36px 80px 36px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #B9DCFA,
+        #EAF4FF 58%,
+        #F9DDE5
+    );
+}
+
+.program-art.gold {
+    background: linear-gradient(
+        145deg,
+        #F8DF8D,
+        #FFF5DC 60%,
+        #F8E1D2
+    );
+}
+
+.program-art.lavender {
+    background: linear-gradient(
+        145deg,
+        #C8D5F5,
+        #E9E2F5 60%,
+        #EAF4FF
+    );
+}
+
+.program-art img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.program-art .art-symbol {
+    font-size: 104px;
+}
+
+.program-art .art-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 22px;
+    left: 22px;
+    right: 22px;
+    background: rgba(255,255,255,.88);
+    padding: 13px 18px;
+    border-radius: 18px;
+    color: #2455B5;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* TEXT AREA */
+
+.program-copy {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.program-copy .kicker {
+    display: block;
+    color: #4D83DB;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.program-copy h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #26364A;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.program-copy h2 em {
+    color: #4D83DB;
+    font-style: italic;
+}
+
+.program-copy p {
+    font-family: 'Nunito', sans-serif;
+    color: #52647A;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+    word-spacing: normal;
+    letter-spacing: normal;
+    margin: 0;
+}
+
+/* PROGRAM POINTS */
+
+.program-points {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.program-point {
+    background: #F0F6FF;
+    border: 1px solid #E2EDFF;
+    border-radius: 16px;
+    padding: 17px;
+    color: #52647A;
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    line-height: 1.65;
+    min-width: 0;
+}
+
+.program-point strong {
+    display: block;
+    color: #2455B5;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* CLOSING SECTION */
+
+.program-note {
+    padding: 72px 0;
+    background: #EAF4FF;
+}
+
+.program-note-card {
+    max-width: 920px;
+    margin: auto;
+    text-align: center;
+    padding: 42px 35px;
+    background: #fff;
+    border-radius: 30px;
+    box-shadow: 0 12px 35px rgba(36,85,181,.08);
+}
+
+.program-note-card h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    color: #2455B5;
+    margin: 0 0 12px;
+}
+
+.program-note-card p {
+    color: #52647A;
+    line-height: 1.85;
+    margin: 0 auto;
+    max-width: 760px;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .program-layout,
+    .program-layout.reverse {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .program-art {
+        min-height: 320px;
+    }
+
+    .program-copy {
+        order: 1;
+    }
+
+    .program-art {
+        order: 0;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 560px) {
+    .programs-intro {
+        padding: 58px 0 35px;
+    }
+
+    .programs-intro h2,
+    .program-section h2 {
+        font-size: 34px;
+    }
+
+    .program-section {
+        padding: 55px 0;
+    }
+
+    .program-art {
+        min-height: 260px;
+        border-radius: 28px 55px 28px 55px;
+    }
+
+    .program-copy h2 {
+        font-size: 32px;
+    }
+
+    .program-points {
+        grid-template-columns: 1fr;
+    }
+
+    .program-note {
+        padding: 55px 0;
+    }
+
+    .program-note-card {
+        padding: 30px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Navigasi utama">
+
+    <a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda">
+        <img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+        aria-controls="navLinks">☰</button>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <button class="drop-trigger" type="button" aria-expanded="false">
+                About Us <span>⌄</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="about.html">Our Profile</a>
+                <a href="about.html#vision">Our Vision &amp; Mission</a>
+                <a href="about.html#team">Our Educators</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="drop-trigger" type="button" aria-expanded="false">
+                Programs <span>⌄</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="#playgroup">Playgroup</a>
+                <a href="#kindergarten-a">Kindergarten A</a>
+                <a href="#kindergarten-b">Kindergarten B</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="drop-trigger" type="button" aria-expanded="false">
+                Learning <span>⌄</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="learning.html#approach">Learning Approach</a>
+                <a href="learning.html#activities">Learning Activities</a>
+                <a href="learning.html#schedule">Daily Schedule</a>
+                <a href="learning.html#extracurricular">Extracurricular</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="drop-trigger" type="button" aria-expanded="false">
+                School Life <span>⌄</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="school-life.html#facilities">Facilities</a>
+                <a href="school-life.html#gallery">Gallery</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="drop-trigger" type="button" aria-expanded="false">
+                Parent Info <span>⌄</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="parent-info.html#calendar">School Calendar</a>
+                <a href="parent-info.html#guide">Parent Guide</a>
+                <a href="parent-info.html#fees">Tuition &amp; Fees</a>
+                <a href="parent-info.html#faq">FAQ</a>
+            </div>
+        </div>
+
+        <a href="contact.html">Contact</a>
+        <a href="developer.html">Website Developer</a>
+    </div>
+
+    <div class="nav-actions">
+        <button class="language-toggle" id="languageToggle"
+            type="button" aria-label="Ganti bahasa">EN</button>
+        <a class="button button-small" href="admissions.html">Apply Now</a>
+    </div>
+
+</nav>
+</header>
+
+<main>
+
+<!-- PROGRAM INTRO -->
+<section class="programs-intro">
+    <div class="container">
+        <span class="kicker">GROWING THROUGH EVERY STAGE</span>
+
+        <h2>A Place to <em>Grow and Discover.</em></h2>
+
+        <p
+            data-id="Program di Lumière Preschool dirancang untuk mendampingi perjalanan belajar anak secara bertahap. Melalui pendekatan yang terinspirasi Reggio Emilia, setiap kelompok mendapat kesempatan untuk mengembangkan rasa ingin tahu, kreativitas, kemampuan berkomunikasi, dan kemandirian melalui pengalaman yang bermakna."
+            data-en="Lumière Preschool programs are designed to support children's learning journeys step by step. Inspired by the Reggio Emilia approach, each group is given opportunities to develop curiosity, creativity, communication, and independence through meaningful experiences.">
+            Program di Lumière Preschool dirancang untuk mendampingi perjalanan belajar anak secara bertahap. Melalui pendekatan yang terinspirasi Reggio Emilia, setiap kelompok mendapat kesempatan untuk mengembangkan rasa ingin tahu, kreativitas, kemampuan berkomunikasi, dan kemandirian melalui pengalaman yang bermakna.
+        </p>
+    </div>
+</section>
+
+<!-- PLAYGROUP -->
+<section class="program-section" id="playgroup">
+    <div class="container program-layout">
+
+        <div class="program-art">
+            <img src="assets/playgroup.jpg"
+                alt="Children enjoying Playgroup activities">
+            <div class="art-caption">A Gentle First Step</div>
+        </div>
+
+        <div class="program-copy">
+            <span class="kicker">01 / FIRST EXPERIENCES</span>
+
+            <h2>Playgroup <em>Program.</em></h2>
+
+            <p
+                data-id="Playgroup menjadi ruang awal bagi anak untuk mengenal lingkungan belajar di luar rumah. Melalui permainan, interaksi sederhana, dan eksplorasi yang menyenangkan, anak mulai membangun rasa aman, percaya diri, serta ketertarikan untuk mencoba hal-hal baru."
+                data-en="Playgroup offers children an early opportunity to become familiar with a learning environment beyond home. Through play, simple interactions, and joyful exploration, children begin to build a sense of security, confidence, and curiosity to try new things.">
+                Playgroup menjadi ruang awal bagi anak untuk mengenal lingkungan belajar di luar rumah. Melalui permainan, interaksi sederhana, dan eksplorasi yang menyenangkan, anak mulai membangun rasa aman, percaya diri, serta ketertarikan untuk mencoba hal-hal baru.
+            </p>
+
+            <p
+                data-id="Guru mendampingi anak melalui rutinitas yang hangat dan kegiatan yang memberi ruang untuk bergerak, mengamati, menyentuh, berkomunikasi, serta mengenali lingkungan sekitarnya."
+                data-en="Teachers guide children through warm routines and experiences that invite them to move, observe, touch, communicate, and become familiar with the world around them.">
+                Guru mendampingi anak melalui rutinitas yang hangat dan kegiatan yang memberi ruang untuk bergerak, mengamati, menyentuh, berkomunikasi, serta mengenali lingkungan sekitarnya.
+            </p>
+
+            <div class="program-points">
+                <div class="program-point">
+                    <strong>Social Connection</strong>
+                    Mengenal teman dan belajar berinteraksi.
+                </div>
+
+                <div class="program-point">
+                    <strong>Playful Exploration</strong>
+                    Mengeksplorasi benda, tekstur, dan lingkungan.
+                </div>
+
+                <div class="program-point">
+                    <strong>Early Independence</strong>
+                    Mulai mencoba melakukan hal sederhana secara mandiri.
+                </div>
+
+                <div class="program-point">
+                    <strong>Creative Expression</strong>
+                    Mengekspresikan diri melalui gerak, suara, dan karya.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- KINDERGARTEN A -->
+<section class="program-section" id="kindergarten-a">
+    <div class="container program-layout reverse">
+
+        <div class="program-copy">
+            <span class="kicker">02 / BUILDING CONFIDENCE</span>
+
+            <h2>Kindergarten A <em>Program.</em></h2>
+
+            <p
+                data-id="Kindergarten A mendukung anak untuk semakin aktif menyampaikan ide, mengembangkan rasa ingin tahu, dan membangun hubungan dengan teman. Kegiatan belajar disusun melalui pengalaman langsung, percakapan, permainan kolaboratif, serta proyek sederhana yang berangkat dari hal-hal menarik di sekitar anak."
+                data-en="Kindergarten A encourages children to share ideas more actively, deepen their curiosity, and build relationships with peers. Learning experiences include hands-on exploration, conversations, collaborative play, and simple projects inspired by children's surroundings.">
+                Kindergarten A mendukung anak untuk semakin aktif menyampaikan ide, mengembangkan rasa ingin tahu, dan membangun hubungan dengan teman. Kegiatan belajar disusun melalui pengalaman langsung, percakapan, permainan kolaboratif, serta proyek sederhana yang berangkat dari hal-hal menarik di sekitar anak.
+            </p>
+
+            <p
+                data-id="Anak diberi kesempatan untuk bertanya, mengamati, mencoba berbagai kemungkinan, dan menceritakan kembali pengalaman mereka dengan cara yang beragam."
+                data-en="Children are encouraged to ask questions, observe, test possibilities, and share their experiences in different ways.">
+                Anak diberi kesempatan untuk bertanya, mengamati, mencoba berbagai kemungkinan, dan menceritakan kembali pengalaman mereka dengan cara yang beragam.
+            </p>
+
+            <div class="program-points">
+                <div class="program-point">
+                    <strong>Curiosity &amp; Questions</strong>
+                    Mengembangkan keberanian untuk bertanya dan mencari tahu.
+                </div>
+
+                <div class="program-point">
+                    <strong>Creative Thinking</strong>
+                    Mencoba ide dan solusi melalui kegiatan kreatif.
+                </div>
+
+                <div class="program-point">
+                    <strong>Friendship &amp; Collaboration</strong>
+                    Belajar bekerja sama dan menghargai teman.
+                </div>
+
+                <div class="program-point">
+                    <strong>Communication</strong>
+                    Mengungkapkan gagasan melalui bahasa dan karya.
+                </div>
+            </div>
+        </div>
+
+        <div class="program-art gold">
+            <img src="assets/kindergarten-a.jpg"
+                alt="Children exploring and learning together">
+            <div class="art-caption">Curious Minds, Growing Ideas</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- KINDERGARTEN B -->
+<section class="program-section" id="kindergarten-b">
+    <div class="container program-layout">
+
+        <div class="program-art lavender">
+            <img src="assets/kindergarten-b.jpg"
+                alt="Children learning and exploring together">
+            <div class="art-caption">Ready for New Possibilities</div>
+        </div>
+
+        <div class="program-copy">
+            <span class="kicker">03 / PREPARING FOR WHAT'S NEXT</span>
+
+            <h2>Kindergarten B <em>Program.</em></h2>
+
+            <p
+                data-id="Kindergarten B memberikan ruang bagi anak untuk memperluas pemahaman, mengembangkan inisiatif, dan menerapkan keterampilan yang telah dibangun melalui pengalaman belajar sebelumnya. Anak terlibat dalam proyek yang lebih mendalam, kegiatan pemecahan masalah, dan kerja kelompok."
+                data-en="Kindergarten B gives children room to broaden their understanding, take initiative, and apply skills developed through earlier learning experiences. Children engage in deeper projects, problem-solving experiences, and group work.">
+                Kindergarten B memberikan ruang bagi anak untuk memperluas pemahaman, mengembangkan inisiatif, dan menerapkan keterampilan yang telah dibangun melalui pengalaman belajar sebelumnya. Anak terlibat dalam proyek yang lebih mendalam, kegiatan pemecahan masalah, dan kerja kelompok.
+            </p>
+
+            <p
+                data-id="Pendampingan guru membantu anak membangun kepercayaan diri, mengelola tanggung jawab sederhana, serta mempersiapkan diri untuk melanjutkan perjalanan ke jenjang pendidikan berikutnya."
+                data-en="Teacher guidance helps children build confidence, manage simple responsibilities, and prepare for the next stage of their educational journey.">
+                Pendampingan guru membantu anak membangun kepercayaan diri, mengelola tanggung jawab sederhana, serta mempersiapkan diri untuk melanjutkan perjalanan ke jenjang pendidikan berikutnya.
+            </p>
+
+            <div class="program-points">
+                <div class="program-point">
+                    <strong>Project Exploration</strong>
+                    Mengembangkan gagasan melalui proyek bersama.
+                </div>
+
+                <div class="program-point">
+                    <strong>Problem Solving</strong>
+                    Belajar mencoba, mengevaluasi, dan menemukan solusi.
+                </div>
+
+                <div class="program-point">
+                    <strong>Growing Independence</strong>
+                    Melatih tanggung jawab dan kemandirian.
+                </div>
+
+                <div class="program-point">
+                    <strong>School Readiness</strong>
+                    Membangun kesiapan untuk tahap belajar berikutnya.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CLOSING NOTE -->
+<section class="program-note">
+    <div class="container">
+        <div class="program-note-card">
+            <h2>Every Child Has Their Own Way to Shine.</h2>
+
+            <p
+                data-id="Di setiap program, kami menghargai bahwa setiap anak berkembang dengan kecepatan dan cara yang berbeda. Guru mengamati kebutuhan serta minat anak agar pengalaman belajar dapat terasa relevan, menyenangkan, dan bermakna."
+                data-en="In every program, we recognize that each child grows at their own pace and in their own way. Teachers observe children's needs and interests so learning experiences remain relevant, joyful, and meaningful.">
+                Di setiap program, kami menghargai bahwa setiap anak berkembang dengan kecepatan dan cara yang berbeda. Guru mengamati kebutuhan serta minat anak agar pengalaman belajar dapat terasa relevan, menyenangkan, dan bermakna.
+            </p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div class="footer-brand-block">
+            <img src="assets/logo-lumiere.png" alt="Lumière Preschool">
+            <p
+                data-en="A joyful place to explore, create, discover, and grow."
+                data-id="Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.">
+                Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.
+            </p>
+        </div>
+
+        <div>
+            <h3>Explore</h3>
+            <a href="about.html">About Us</a>
+            <a href="programs.html">Programs</a>
+            <a href="learning.html">Learning</a>
+            <a href="school-life.html">School Life</a>
+        </div>
+
+        <div>
+            <h3>For Families</h3>
+            <a href="parent-info.html">Parent Info</a>
+            <a href="admissions.html">PPDB / Admission</a>
+            <a href="tuition.html">Tuition &amp; Fees</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p>
+            <p>0812xxxxxxxx<br>info@lumierepreschool.com</p>
+            <p>Senin–Jumat, 07.30–15.00 WIB</p>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <span>© <span id="year"></span> Lumière Preschool</span>
+        <a href="admin/login.html">Admin Login</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

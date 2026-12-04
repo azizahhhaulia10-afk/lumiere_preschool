@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jelajahi pendekatan belajar, aktivitas, rutinitas harian, dan kegiatan pengembangan minat di Lumière Preschool.">
+<title>Learning | Lumière Preschool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+/* LEARNING PAGE */
+.learning-hero{position:relative;min-height:390px;padding:95px 20px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(234,244,255,.38),rgba(234,244,255,.38)),url("assets/learning-hero.jpg");background-size:cover;background-position:center 45%;background-repeat:no-repeat}
+.learning-hero .container{position:relative;z-index:1;max-width:850px;margin:auto}
+.learning-hero .kicker{color:#2455B5;font-size:14px;font-weight:900;letter-spacing:2px}
+.learning-hero h1{font-family:'Fredoka',sans-serif;color:#26364A;font-size:clamp(38px,6vw,58px);line-height:1.12;margin:12px 0}
+.learning-hero h1 em{color:#4D83DB;font-style:normal}
+.learning-hero p{max-width:720px;margin:0 auto;color:#000000;line-height:1.85;font-size:16px}
+.learning-section{padding:76px 0}
+.learning-section.soft{background:#EAF4FF}
+.learning-section.tint{background:#F5F8FF}
+.learning-heading{text-align:center;max-width:790px;margin:0 auto 38px}
+.learning-heading .kicker{color:#4D83DB;font-size:12px;font-weight:900;letter-spacing:2px}
+.learning-heading h2{font-family:'Fredoka',sans-serif;color:#26364A;font-size:clamp(32px,4vw,42px);line-height:1.2;margin:9px 0 13px}
+.learning-heading h2 em{color:#4D83DB}
+.learning-heading p{color:#52647A;line-height:1.85;margin:0}
+.learning-approach-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}
+.approach-feature{background:#fff;border-radius:28px;padding:34px;box-shadow:0 12px 35px rgba(36,85,181,.07)}
+.approach-feature h3,.learning-card h3,.schedule-card h3,.extra-card h3{font-family:'Fredoka',sans-serif;color:#2455B5;font-size:23px;margin:0 0 12px}
+.approach-feature p {
+    color: #52647A;
+    line-height: 1.85;
+    text-align: justify;
+    margin: 0 0 14px;
+}
+.approach-side{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.approach-point{background:#DCEBFF;border-radius:20px;padding:23px;display:flex;flex-direction:column;justify-content:center;min-height:150px}
+.approach-point:nth-child(2){background:#FCE9EC}
+.approach-point:nth-child(3){background:#FFF3D6}
+.approach-point:nth-child(4){background:#E8E3F7}
+.approach-point strong{font-family:'Fredoka',sans-serif;color:#26364A;font-size:17px;margin-bottom:6px}
+.approach-point span{color:#52647A;font-size:13px;line-height:1.65}
+.learning-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.learning-card{background:#fff;border:1px solid #E5EEFA;border-radius:22px;padding:25px;box-shadow:0 10px 28px rgba(36,85,181,.05)}
+.learning-card .card-number{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:14px;background:#EAF4FF;color:#2455B5;font-family:'Fredoka',sans-serif;font-weight:700;margin-bottom:17px}
+.learning-card p{color:#52647A;line-height:1.75;font-size:14px;margin:0}
+.schedule-wrap{max-width:900px;margin:0 auto;display:grid;gap:13px}
+.schedule-item{display:grid;grid-template-columns:145px 1fr;gap:20px;align-items:center;background:#fff;border-radius:17px;padding:18px 22px;border:1px solid #E5EEFA}
+.schedule-time{font-family:'Fredoka',sans-serif;color:#2455B5;font-weight:600;font-size:17px}
+.schedule-detail strong{display:block;color:#26364A;font-family:'Fredoka',sans-serif;font-size:17px;margin-bottom:3px}
+.schedule-detail span{color:#68788B;font-size:14px;line-height:1.6}
+.extra-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.extra-card{background:#fff;border-radius:22px;padding:27px;border:1px solid #E5EEFA}
+.extra-card .extra-label{font-size:11px;font-weight:900;letter-spacing:1.5px;color:#4D83DB;margin-bottom:12px;display:block}
+.extra-card p{font-size:14px;line-height:1.75;color:#52647A;margin:0}
+.learning-note{padding:65px 0;background:#EAF4FF}
+.learning-note-box{max-width:900px;margin:auto;padding:38px 30px;background:#fff;border-radius:28px;text-align:center;box-shadow:0 12px 35px rgba(36,85,181,.07)}
+.learning-note-box h2{font-family:'Fredoka',sans-serif;color:#2455B5;font-size:30px;margin:0 0 10px}
+.learning-note-box p{max-width:740px;margin:0 auto;color:#52647A;line-height:1.85}
+@media(max-width:850px){.learning-approach-grid{grid-template-columns:1fr}.learning-cards,.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.learning-hero{min-height:330px;padding:72px 20px}.learning-section{padding:55px 0}.approach-feature{padding:25px}.approach-side{grid-template-columns:1fr 1fr}.learning-cards,.extra-grid{grid-template-columns:1fr}.schedule-item{grid-template-columns:1fr;gap:5px;padding:17px}.learning-note{padding:50px 0}.learning-note-box{padding:28px 20px}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Navigasi utama">
+<a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda"><img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool"></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="navLinks">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">About Us <span>⌄</span></button><div class="dropdown-menu"><a href="about.html">Our Profile</a><a href="about.html#vision">Our Vision &amp; Mission</a><a href="about.html#team">Our Educators</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Programs <span>⌄</span></button><div class="dropdown-menu"><a href="programs.html#playgroup">Playgroup</a><a href="programs.html#kindergarten-a">Kindergarten A</a><a href="programs.html#kindergarten-b">Kindergarten B</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Learning <span>⌄</span></button><div class="dropdown-menu"><a href="#approach">Learning Approach</a><a href="#activities">Learning Activities</a><a href="#schedule">Daily Schedule</a><a href="#extracurricular">Extracurricular</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">School Life <span>⌄</span></button><div class="dropdown-menu"><a href="school-life.html#facilities">Facilities</a><a href="school-life.html#gallery">Gallery</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Parent Info <span>⌄</span></button><div class="dropdown-menu"><a href="parent-info.html#calendar">School Calendar</a><a href="parent-info.html#guide">Parent Guide</a><a href="parent-info.html#fees">Tuition &amp; Fees</a><a href="parent-info.html#faq">FAQ</a></div></div>
+<a href="contact.html">Contact</a>
+<a href="developer.html">Website Developer</a>
+</div>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button" aria-label="Ganti bahasa">EN</button><a class="button button-small" href="admissions.html">Apply Now</a></div>
+</nav>
+</header>
+<main>
+<section class="learning-hero">
+<div class="container"><span class="kicker">LEARNING WITH PURPOSE</span><h1>Curiosity Leads to <em>Discovery.</em></h1><p data-id="Di Lumière Preschool, anak belajar melalui pengalaman yang dekat dengan kehidupan mereka. Setiap pertanyaan, percobaan, dan ide menjadi bagian dari proses tumbuh dan menemukan hal baru." data-en="At Lumière Preschool, children learn through experiences connected to their everyday lives. Every question, experiment, and idea becomes part of growing and discovering something new.">Di Lumière Preschool, anak belajar melalui pengalaman yang dekat dengan kehidupan mereka. Setiap pertanyaan, percobaan, dan ide menjadi bagian dari proses tumbuh dan menemukan hal baru.</p></div>
+</section>
+
+<section class="learning-section" id="approach">
+<div class="container">
+<div class="learning-heading"><span class="kicker">01 / OUR APPROACH</span><h2>Learning Begins with <em>Wonder.</em></h2><p data-id="Kami terinspirasi oleh pendekatan Reggio Emilia yang memandang anak sebagai individu aktif, penuh potensi, dan memiliki banyak cara untuk mengekspresikan gagasan. Guru hadir sebagai pendamping yang mengamati, mendengarkan, dan membantu anak mengembangkan rasa ingin tahunya." data-en="We are inspired by the Reggio Emilia approach, which sees children as capable, curious individuals with many ways to express their ideas. Teachers act as guides who observe, listen, and help children develop their curiosity.">Kami terinspirasi oleh pendekatan Reggio Emilia yang memandang anak sebagai individu aktif, penuh potensi, dan memiliki banyak cara untuk mengekspresikan gagasan. Guru hadir sebagai pendamping yang mengamati, mendengarkan, dan membantu anak mengembangkan rasa ingin tahunya.</p></div>
+<div class="learning-approach-grid">
+<div class="approach-feature"><h3>The Reggio Emilia Inspiration</h3><p data-id="Pembelajaran berangkat dari minat dan pertanyaan anak. Melalui proyek, percakapan, pengamatan, dan eksplorasi, anak diajak membangun pemahaman berdasarkan pengalaman nyata, bukan hanya menerima informasi." data-en="Learning grows from children's interests and questions. Through projects, conversations, observation, and exploration, children build understanding through real experiences rather than simply receiving information.">Pembelajaran berangkat dari minat dan pertanyaan anak. Melalui proyek, percakapan, pengamatan, dan eksplorasi, anak diajak membangun pemahaman berdasarkan pengalaman nyata, bukan hanya menerima informasi.</p><p data-id="Lingkungan disiapkan sebagai ruang yang mengundang anak untuk mencoba, bekerja sama, berkarya, dan menemukan kemungkinan baru." data-en="The environment is prepared as a space that invites children to experiment, collaborate, create, and discover new possibilities.">Lingkungan disiapkan sebagai ruang yang mengundang anak untuk mencoba, bekerja sama, berkarya, dan menemukan kemungkinan baru.</p></div>
+<div class="approach-side">
+<div class="approach-point"><strong>Child-Led Exploration</strong><span>Minat dan pertanyaan anak menjadi awal kegiatan belajar.</span></div>
+<div class="approach-point"><strong>Learning Together</strong><span>Anak belajar berbagi ide dan membangun pemahaman bersama.</span></div>
+<div class="approach-point"><strong>Many Ways to Express</strong><span>Anak menyampaikan gagasan melalui bahasa, seni, gerak, dan karya.</span></div>
+<div class="approach-point"><strong>Meaningful Environment</strong><span>Ruang dan material membantu memantik rasa ingin tahu.</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="learning-section soft" id="activities">
+<div class="container">
+<div class="learning-heading"><span class="kicker">02 / EVERYDAY DISCOVERIES</span><h2>Learning Through <em>Experience.</em></h2><p data-id="Kegiatan belajar dirancang agar anak dapat terlibat secara langsung. Anak mendapat kesempatan untuk mengamati, mencoba, berdiskusi, bergerak, dan menuangkan ide melalui berbagai bentuk kegiatan." data-en="Learning experiences are designed to invite children to participate actively. Children have opportunities to observe, experiment, discuss, move, and express ideas through different activities.">Kegiatan belajar dirancang agar anak dapat terlibat secara langsung. Anak mendapat kesempatan untuk mengamati, mencoba, berdiskusi, bergerak, dan menuangkan ide melalui berbagai bentuk kegiatan.</p></div>
+<div class="learning-cards">
+<div class="learning-card"><span class="card-number">01</span><h3>Creative Atelier</h3><p>Bereksperimen dengan warna, bentuk, tekstur, dan beragam material untuk mengekspresikan gagasan melalui karya.</p></div>
+<div class="learning-card"><span class="card-number">02</span><h3>Nature Exploration</h3><p>Mengamati tanaman, serangga, air, cahaya, dan perubahan di lingkungan sekitar melalui pengalaman langsung.</p></div>
+<div class="learning-card"><span class="card-number">03</span><h3>Story &amp; Language</h3><p>Mengembangkan kemampuan berbahasa melalui cerita, percakapan, membaca bersama, dan bermain peran.</p></div>
+<div class="learning-card"><span class="card-number">04</span><h3>Early Numeracy</h3><p>Mengenal pola, bentuk, ukuran, jumlah, dan konsep sederhana melalui permainan serta benda konkret.</p></div>
+<div class="learning-card"><span class="card-number">05</span><h3>Movement &amp; Music</h3><p>Mengeksplorasi gerak, irama, lagu, dan permainan yang mendukung koordinasi serta ekspresi diri.</p></div>
+<div class="learning-card"><span class="card-number">06</span><h3>Collaborative Projects</h3><p>Mengembangkan ide bersama teman melalui proyek sederhana, diskusi, percobaan, dan pemecahan masalah.</p></div>
+</div>
+</div>
+</section>
+
+<section class="learning-section" id="schedule">
+<div class="container">
+<div class="learning-heading"><span class="kicker">03 / A DAY AT LUMIÈRE</span><h2>A Day Full of <em>Possibilities.</em></h2><p data-id="Rutinitas harian memberikan keseimbangan antara kegiatan terarah, eksplorasi bebas, waktu istirahat, dan interaksi bersama teman. Jadwal berikut merupakan gambaran kegiatan harian yang dapat menyesuaikan kebutuhan setiap kelompok usia." data-en="Daily routines offer a balance of guided activities, open exploration, rest, and time with friends. The schedule below is an example and may be adjusted to each age group's needs.">Rutinitas harian memberikan keseimbangan antara kegiatan terarah, eksplorasi bebas, waktu istirahat, dan interaksi bersama teman. Jadwal berikut merupakan gambaran kegiatan harian yang dapat menyesuaikan kebutuhan setiap kelompok usia.</p></div>
+<div class="schedule-wrap">
+<div class="schedule-item"><div class="schedule-time">07.30 – 08.00</div><div class="schedule-detail"><strong>Warm Welcome</strong><span>Kedatangan, sapaan pagi, dan bermain sambil menunggu teman.</span></div></div>
+<div class="schedule-item"><div class="schedule-time">08.00 – 08.30</div><div class="schedule-detail"><strong>Morning Circle</strong><span>Berbagi cerita, bernyanyi, dan mengenal rencana kegiatan hari ini.</span></div></div>
+<div class="schedule-item"><div class="schedule-time">08.30 – 09.30</div><div class="schedule-detail"><strong>Discovery &amp; Exploration</strong><span>Eksplorasi material, kegiatan proyek, dan pengalaman belajar utama.</span></div></div>
+<div class="schedule-item"><div class="schedule-time">09.30 – 10.00</div><div class="schedule-detail"><strong>Snack &amp; Social Time</strong><span>Makan ringan, membangun kebiasaan mandiri, dan berinteraksi.</span></div></div>
+<div class="schedule-item"><div class="schedule-time">10.00 – 10.45</div><div class="schedule-detail"><strong>Outdoor Play</strong><span>Bergerak, bermain, dan mengenali lingkungan sekitar.</span></div></div>
+<div class="schedule-item"><div class="schedule-time">10.45 – 11.30</div><div class="schedule-detail"><strong>Creative Expression</strong><span>Seni, musik, cerita, atau kegiatan kelompok sesuai tema.</span></div></div>
+<div class="schedule-item"><div class="schedule-time">11.30 – 12.00</div><div class="schedule-detail"><strong>Reflection &amp; Goodbye</strong><span>Mengingat pengalaman hari ini, merapikan perlengkapan, dan bersiap pulang.</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="learning-section tint" id="extracurricular">
+<div class="container">
+<div class="learning-heading"><span class="kicker">04 / BEYOND THE CLASSROOM</span><h2>Discover More, <em>Grow More.</em></h2><p data-id="Kegiatan tambahan memberi ruang bagi anak untuk mencoba pengalaman baru, mengenali minat, dan mengembangkan kemampuan melalui aktivitas yang menyenangkan." data-en="Enrichment activities give children opportunities to try new experiences, discover interests, and develop abilities through joyful activities.">Kegiatan tambahan memberi ruang bagi anak untuk mencoba pengalaman baru, mengenali minat, dan mengembangkan kemampuan melalui aktivitas yang menyenangkan.</p></div>
+<div class="extra-grid">
+<div class="extra-card"><span class="extra-label">ART &amp; CREATIVITY</span><h3>Little Artists</h3><p>Aktivitas seni dan kerajinan untuk mengeksplorasi ide, warna, bentuk, serta berbagai material.</p></div>
+<div class="extra-card"><span class="extra-label">MOVEMENT</span><h3>Little Movers</h3><p>Permainan gerak dan aktivitas fisik yang mendukung koordinasi, keseimbangan, dan rasa percaya diri.</p></div>
+<div class="extra-card"><span class="extra-label">MUSIC &amp; RHYTHM</span><h3>Little Musicians</h3><p>Mengenal lagu, bunyi, ritme, dan alat musik sederhana sebagai sarana berekspresi.</p></div>
+</div>
+</div>
+</section>
+
+<section class="learning-note"><div class="container"><div class="learning-note-box"><h2>Every Discovery Matters.</h2><p data-id="Kami percaya proses belajar yang bermakna tumbuh dari kesempatan untuk bertanya, mencoba, dan menemukan. Setiap anak memiliki cara unik untuk belajar, dan setiap proses kecil layak dihargai." data-en="We believe meaningful learning grows from opportunities to ask, experiment, and discover. Every child has a unique way of learning, and every small step deserves to be valued.">Kami percaya proses belajar yang bermakna tumbuh dari kesempatan untuk bertanya, mencoba, dan menemukan. Setiap anak memiliki cara unik untuk belajar, dan setiap proses kecil layak dihargai.</p></div></div></section>
+</main>
+
+<footer class="footer"><div class="container footer-grid">
+<div class="footer-brand-block"><img src="assets/logo-lumiere.png" alt="Lumière Preschool"><p data-en="A joyful place to explore, create, discover, and grow." data-id="Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.">Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.</p></div>
+<div><h3>Explore</h3><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="learning.html">Learning</a><a href="school-life.html">School Life</a></div>
+<div><h3>For Families</h3><a href="parent-info.html">Parent Info</a><a href="admissions.html">PPDB / Admission</a><a href="tuition.html">Tuition &amp; Fees</a></div>
+<div><h3>Contact</h3><p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p><p>0812xxxxxxxx<br>info@lumierepreschool.com</p><p>Senin–Jumat, 07.30–15.00 WIB</p></div>
+</div><div class="container footer-bottom"><span>© <span id="year"></span> Lumière Preschool</span><a href="admin/login.html">Admin Login</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

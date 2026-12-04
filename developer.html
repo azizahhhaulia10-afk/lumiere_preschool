@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Profil pengembang website Lumière Preschool.">
+<title>Website Developer | Lumière Preschool</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+.dev-hero {
+    padding: 78px 20px 55px;
+    text-align: center;
+    background: linear-gradient(135deg, #EAF4FF, #DCEBFF);
+}
+
+.dev-hero .eyebrow,
+.dev-kicker {
+    color: #2455B5;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.dev-hero h1 {
+    font: 600 clamp(38px, 6vw, 56px)/1.15 Fredoka, sans-serif;
+    color: #26364A;
+    margin: 12px 0;
+}
+
+.dev-hero h1 em {
+    color: #4D83DB;
+}
+
+.dev-hero p {
+    max-width: 680px;
+    margin: auto;
+    color: #52647A;
+    line-height: 1.85;
+}
+
+.dev-section {
+    padding: 70px 0;
+}
+
+.dev-profile {
+    max-width: 980px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 38px;
+    align-items: center;
+}
+
+.dev-photo-wrap {
+    background: #EAF4FF;
+    border-radius: 30px;
+    padding: 18px;
+    box-shadow: 0 14px 34px rgba(36,85,181,.09);
+}
+
+.dev-photo {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    display: block;
+    border-radius: 22px;
+    background: #DCEBFF;
+}
+
+.dev-photo-note {
+    font-size: 12px;
+    color: #68788B;
+    text-align: center;
+    margin: 12px 4px 0;
+}
+
+.dev-info h2 {
+    font: 600 clamp(30px, 4vw, 42px)/1.2 Fredoka, sans-serif;
+    color: #26364A;
+    margin: 9px 0;
+}
+
+.dev-role {
+    display: inline-block;
+    background: #EAF4FF;
+    color: #2455B5;
+    border-radius: 30px;
+    padding: 7px 13px;
+    font-size: 13px;
+    font-weight: 900;
+    margin: 5px 0 8px;
+}
+
+.dev-subject {
+    display: inline-block;
+    background: #EAF4FF;
+    color: #2455B5;
+    border-radius: 30px;
+    padding: 7px 13px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    font-weight: 900;
+    margin: 5px 0 16px;
+    text-align: left;
+}
+
+.dev-info p {
+    color: #586A80;
+    line-height: 1.9;
+    margin: 0 0 14px;
+    text-align: justify;
+}
+
+.dev-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.dev-detail {
+    background: #F5F9FF;
+    border: 1px solid #E4EDF9;
+    border-radius: 15px;
+    padding: 14px;
+}
+
+.dev-detail small {
+    display: block;
+    color: #75849A;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: .7px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.dev-detail strong {
+    color: #26364A;
+    font-size: 14px;
+}
+
+.dev-skills {
+    background: #EAF4FF;
+}
+
+.dev-heading {
+    text-align: center;
+    margin: 0 auto 30px;
+    max-width: 720px;
+}
+
+.dev-heading h2 {
+    font: 600 clamp(29px, 4vw, 38px) Fredoka, sans-serif;
+    color: #26364A;
+    margin: 9px 0;
+}
+
+.dev-heading p {
+    color: #586A80;
+    line-height: 1.8;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.skill-card {
+    background: #fff;
+    border: 1px solid #E1EBF8;
+    border-radius: 20px;
+    padding: 23px;
+    text-align: center;
+}
+
+.skill-icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 12px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: #EAF4FF;
+    color: #2455B5;
+    font-size: 22px;
+}
+
+.skill-card h3 {
+    font: 600 19px Fredoka, sans-serif;
+    color: #26364A;
+    margin: 0 0 7px;
+}
+
+.skill-card p {
+    font-size: 14px;
+    color: #68788B;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.dev-social {
+    max-width: 850px;
+    margin: auto;
+    background: #F3F7FF;
+    border: 1px solid #E1EBF8;
+    border-radius: 24px;
+    padding: 30px;
+    text-align: center;
+}
+
+.dev-social h2 {
+    font: 600 28px Fredoka, sans-serif;
+    color: #2455B5;
+    margin: 0 0 9px;
+}
+
+.dev-social p {
+    color: #586A80;
+    line-height: 1.8;
+    margin: 0 0 17px;
+}
+
+.dev-social a {
+    display: inline-block;
+    text-decoration: none;
+    background: #2455B5;
+    color: #fff;
+    padding: 11px 20px;
+    border-radius: 30px;
+    font-weight: 900;
+}
+
+@media(max-width:760px) {
+    .dev-profile {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+        gap: 25px;
+    }
+
+    .dev-photo-wrap {
+        max-width: 390px;
+        margin: auto;
+    }
+
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dev-details {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:480px) {
+    .dev-hero {
+        padding: 60px 18px 42px;
+    }
+
+    .dev-section {
+        padding: 48px 0;
+    }
+
+    .dev-details {
+        grid-template-columns: 1fr;
+    }
+
+    .dev-social {
+        padding: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Navigasi utama">
+
+<a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda">
+    <img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool">
+</a>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="navLinks">☰</button>
+
+<div class="nav-links" id="navLinks">
+
+    <a href="index.html">Home</a>
+
+    <div class="dropdown">
+        <button class="drop-trigger" type="button" aria-expanded="false">About Us <span>⌄</span></button>
+        <div class="dropdown-menu">
+            <a href="about.html">Our Profile</a>
+            <a href="about.html#vision">Our Vision &amp; Mission</a>
+            <a href="about.html#team">Our Educators</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button class="drop-trigger" type="button" aria-expanded="false">Programs <span>⌄</span></button>
+        <div class="dropdown-menu">
+            <a href="programs.html#playgroup">Playgroup</a>
+            <a href="programs.html#kindergarten-a">Kindergarten A</a>
+            <a href="programs.html#kindergarten-b">Kindergarten B</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button class="drop-trigger" type="button" aria-expanded="false">Learning <span>⌄</span></button>
+        <div class="dropdown-menu">
+            <a href="learning.html#approach">Learning Approach</a>
+            <a href="learning.html#activities">Learning Activities</a>
+            <a href="learning.html#schedule">Daily Schedule</a>
+            <a href="learning.html#extracurricular">Extracurricular</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button class="drop-trigger" type="button" aria-expanded="false">School Life <span>⌄</span></button>
+        <div class="dropdown-menu">
+            <a href="school-life.html#facilities">Facilities</a>
+            <a href="school-life.html#gallery">Gallery</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button class="drop-trigger" type="button" aria-expanded="false">Parent Info <span>⌄</span></button>
+        <div class="dropdown-menu">
+            <a href="parent-info.html#calendar">School Calendar</a>
+            <a href="parent-info.html#guide">Parent Guide</a>
+            <a href="parent-info.html#fees">Tuition &amp; Fees</a>
+            <a href="parent-info.html#faq">FAQ</a>
+        </div>
+    </div>
+
+    <a href="contact.html">Contact</a>
+    <a href="developer.html" aria-current="page">Website Developer</a>
+
+</div>
+
+<div class="nav-actions">
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Ganti bahasa">EN</button>
+    <a class="button button-small" href="admissions.html">Apply Now</a>
+</div>
+
+</nav>
+</header>
+
+<main>
+
+<section class="dev-hero">
+    <span class="eyebrow">BEHIND THE WEBSITE</span>
+    <h1>Meet the <em>Developer.</em></h1>
+    <p>Kenali sosok di balik perancangan dan pengembangan website Lumière Preschool.</p>
+</section>
+
+<section class="dev-section">
+<div class="container">
+<div class="dev-profile">
+
+    <div class="dev-photo-wrap">
+        <img class="dev-photo" src="assets/developer.jpg" alt="Foto Azizah Aulia" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+
+        <div id="photoFallback" style="display:none;aspect-ratio:4/5;border-radius:22px;background:#DCEBFF;color:#2455B5;place-items:center;text-align:center;padding:25px;font:600 22px Fredoka,sans-serif">
+            Your Photo
+            <br>
+            <small style="font:600 13px Nunito,sans-serif;color:#68788B">assets/images/developer.jpg</small>
+        </div>
+
+        <p class="dev-photo-note">Website developer profile</p>
+    </div>
+
+    <div class="dev-info">
+
+        <span class="dev-kicker">THE CREATOR</span>
+
+        <h2>Azizah Aulia</h2>
+
+        <span class="dev-role">Website Developer</span>
+
+        <p class="dev-subject">Subject Educational Technology</p>
+
+        <p>
+            Azizah Aulia merupakan mahasiswa S1 Pendidikan Guru Pendidikan Anak Usia Dini (PG-PAUD) semester 7 yang memiliki ketertarikan pada pengembangan website dan pemanfaatan teknologi dalam dunia pendidikan.
+        </p>
+
+        <p>
+            Dalam proyek Lumière Preschool, Azizah berperan dalam merancang dan mengembangkan website dengan memperhatikan tampilan visual, kemudahan navigasi, serta penyajian informasi sekolah agar mudah diakses oleh orang tua dan pengunjung.
+        </p>
+
+        <div class="dev-details">
+
+            <div class="dev-detail">
+                <small>Education</small>
+                <strong>S1 PG-PAUD</strong>
+            </div>
+
+            <div class="dev-detail">
+                <small>Current Semester</small>
+                <strong>Semester 7</strong>
+            </div>
+
+            <div class="dev-detail">
+                <small>Project Role</small>
+                <strong>Website Developer</strong>
+            </div>
+
+            <div class="dev-detail">
+                <small>NIM</small>
+                <strong>23010684032</strong>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<section class="dev-section dev-skills">
+<div class="container">
+
+    <div class="dev-heading">
+        <span class="dev-kicker">TOOLS &amp; EXPERTISE</span>
+        <h2>Building the Digital Experience.</h2>
+        <p>Teknologi dan perangkat yang digunakan dalam proses pengerjaan website Lumière Preschool.</p>
+    </div>
+
+    <div class="skill-grid">
+
+        <article class="skill-card">
+            <div class="skill-icon">⌨</div>
+            <h3>HTML</h3>
+            <p>Menyusun struktur halaman dan konten website.</p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">✦</div>
+            <h3>CSS</h3>
+            <p>Mengatur tampilan, warna, tipografi, dan responsivitas website.</p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">⚙</div>
+            <h3>JavaScript</h3>
+            <p>Menambahkan interaksi dan fungsi pada elemen website.</p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">▣</div>
+            <h3>Visual Studio Code</h3>
+            <p>Editor kode yang digunakan untuk mengembangkan dan mengelola file website.</p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">✧</div>
+            <h3>ChatGPT</h3>
+            <p>Asisten pendukung untuk eksplorasi ide, penyusunan konten, dan pemecahan masalah selama proses pengembangan.</p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">✧</div>
+            <h3>Canva</h3>
+            <p>Membuat dan mengolah elemen visual, materi grafis, serta aset desain pendukung website.</p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">◎</div>
+            <h3>Creative Design</h3>
+            <p>Memperhatikan konsistensi visual dan pengalaman pengguna dalam setiap halaman.</p>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<section class="dev-section">
+<div class="container">
+
+    <div class="dev-social">
+        <h2>Let's Connect.</h2>
+        <p>Temukan dan ikuti aktivitas melalui Instagram.</p>
+        <a href="https://www.instagram.com/azizhh_10/" target="_blank" rel="noopener noreferrer">@azizhh_10</a>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container footer-grid">
+
+    <div class="footer-brand-block">
+        <img src="assets/logo-lumiere.png" alt="Lumière Preschool">
+        <p>Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.</p>
+    </div>
+
+    <div>
+        <h3>Explore</h3>
+        <a href="about.html">About Us</a>
+        <a href="programs.html">Programs</a>
+        <a href="learning.html">Learning</a>
+        <a href="school-life.html">School Life</a>
+    </div>
+
+    <div>
+        <h3>For Families</h3>
+        <a href="parent-info.html">Parent Info</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+        <h3>Contact</h3>
+        <p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p>
+        <p>0812xxxxxxxx<br>info@lumierepreschool.com</p>
+        <p>Senin–Jumat, 07.30–15.00 WIB</p>
+    </div>
+
+</div>
+
+<div class="container footer-bottom">
+    <span>© <span id="year"></span> Lumière Preschool</span>
+    <a href="developer.html">Website Developer</a>
+    <a href="admin/login.html">Admin Login</a>
+</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

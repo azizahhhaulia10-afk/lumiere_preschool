@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Informasi pendaftaran peserta didik baru Lumière Preschool tahun ajaran 2026/2027.">
+<title>Admissions | Lumière Preschool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.admission-hero{min-height:350px;padding:85px 20px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(234,244,255,.84),rgba(234,244,255,.84)),url("assets/admissions-hero.jpg") center/cover no-repeat}
+.admission-hero .inner{max-width:850px;margin:auto}.eyebrow{color:#2455B5;font-size:13px;font-weight:900;letter-spacing:2px}
+.admission-hero h1{font:600 clamp(38px,6vw,58px)/1.15 Fredoka,sans-serif;color:#26364A;margin:12px 0}
+.admission-hero h1 em,.section-heading h2 em{color:#4D83DB}.admission-hero p{max-width:730px;margin:auto;color:#26364A;line-height:1.85}
+.admission-section{padding:70px 0}.admission-section.soft{background:#EAF4FF}
+.section-heading{text-align:center;max-width:800px;margin:0 auto 36px}.section-heading h2{font:600 clamp(30px,4vw,42px)/1.2 Fredoka,sans-serif;color:#26364A;margin:10px 0 12px}.section-heading p{color:#586A80;line-height:1.8;margin:0}
+.admission-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info-card{background:#fff;border:1px solid #E1EBF8;border-radius:22px;padding:24px;box-shadow:0 10px 26px rgba(36,85,181,.06)}
+.info-card .number{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#EAF4FF;color:#2455B5;font:600 20px Fredoka,sans-serif;margin-bottom:15px}
+.info-card h3{font:600 21px Fredoka,sans-serif;color:#26364A;margin:0 0 8px}.info-card p,.info-card li{color:#586A80;font-size:14px;line-height:1.75}
+.info-card ul{padding-left:19px;margin:9px 0 0}
+.program-card{background:#fff;border:1px solid #E1EBF8;border-radius:22px;padding:25px;box-shadow:0 10px 26px rgba(36,85,181,.06)}
+.program-card h3{font:600 23px Fredoka,sans-serif;color:#2455B5;margin:0 0 7px}.program-card p{color:#586A80;line-height:1.75;font-size:14px;margin:0}
+.program-age{display:inline-block;background:#EAF4FF;color:#2455B5;padding:6px 11px;border-radius:30px;font-size:12px;font-weight:900;margin-bottom:13px}
+.steps{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:#fff;border-radius:18px;padding:20px 16px;border:1px solid #E1EBF8}.step b{display:block;font:600 25px Fredoka,sans-serif;color:#4D83DB;margin-bottom:8px}.step h3{font:600 18px Fredoka,sans-serif;color:#26364A;margin:0 0 7px}.step p{font-size:13px;color:#586A80;line-height:1.7;margin:0}
+.form-shell{max-width:900px;margin:auto;background:#fff;border:1px solid #E1EBF8;border-radius:24px;padding:30px;box-shadow:0 12px 30px rgba(36,85,181,.07)}
+.form-shell h3{font:600 23px Fredoka,sans-serif;color:#26364A;margin:0 0 20px}.form-group-title{font:600 18px Fredoka,sans-serif;color:#2455B5;margin:25px 0 14px;padding-bottom:9px;border-bottom:1px solid #E5EDF8}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+.field label{font-weight:900;font-size:14px;color:#26364A}.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid #C9D9EF;border-radius:12px;background:#fff;color:#26364A;font:600 14px Nunito,sans-serif}.field textarea{min-height:100px;resize:vertical}
+.form-note{font-size:12px;color:#718096;line-height:1.65;margin:14px 0 20px}.form-status{display:none;margin-top:14px;padding:13px 15px;border-radius:12px;background:#EAF4FF;color:#2455B5;font-size:14px;line-height:1.6}
+.closing{max-width:900px;margin:auto;text-align:center;padding:34px;background:#F0F6FF;border:1px solid #E2EDFF;border-radius:24px}.closing h2{font:600 29px Fredoka,sans-serif;color:#2455B5;margin:0 0 9px}.closing p{color:#52647A;line-height:1.8;margin:0}
+@media(max-width:850px){.admission-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.admission-hero{min-height:300px;padding:60px 20px}.admission-section{padding:50px 0}.admission-grid,.steps,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-shell{padding:21px}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Navigasi utama">
+<a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda"><img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool"></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="navLinks">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">About Us <span>⌄</span></button><div class="dropdown-menu"><a href="about.html">Our Profile</a><a href="about.html#vision">Our Vision &amp; Mission</a><a href="about.html#team">Our Educators</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Programs <span>⌄</span></button><div class="dropdown-menu"><a href="programs.html#playgroup">Playgroup</a><a href="programs.html#kindergarten-a">Kindergarten A</a><a href="programs.html#kindergarten-b">Kindergarten B</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Learning <span>⌄</span></button><div class="dropdown-menu"><a href="learning.html#approach">Learning Approach</a><a href="learning.html#activities">Learning Activities</a><a href="learning.html#schedule">Daily Schedule</a><a href="learning.html#extracurricular">Extracurricular</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">School Life <span>⌄</span></button><div class="dropdown-menu"><a href="school-life.html#facilities">Facilities</a><a href="school-life.html#gallery">Gallery</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Parent Info <span>⌄</span></button><div class="dropdown-menu"><a href="parent-info.html#calendar">School Calendar</a><a href="parent-info.html#guide">Parent Guide</a><a href="parent-info.html#fees">Tuition &amp; Fees</a><a href="parent-info.html#faq">FAQ</a></div></div>
+<a href="contact.html">Contact</a>
+<a href="developer.html">Website Developer</a>
+</div>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button" aria-label="Ganti bahasa">EN</button><a class="button button-small" href="admissions.html" aria-current="page">Apply Now</a></div>
+</nav>
+</header>
+<main>
+<section class="admission-hero"><div class="inner"><span class="eyebrow">ADMISSIONS • ACADEMIC YEAR 2026/2027</span><h1>Your Child's Journey <em>Starts Here.</em></h1><p>Pendaftaran peserta didik baru Lumière Preschool tahun ajaran 2026/2027. Mari tumbuh bersama dalam lingkungan belajar yang hangat, aman, dan penuh rasa ingin tahu.</p></div></section>
+<section class="admission-section"><div class="container"><div class="section-heading"><span class="eyebrow">WHY LUMIÈRE</span><h2>A Wonderful Place to <em>Begin.</em></h2><p>Kami mendampingi anak untuk belajar melalui rasa ingin tahu, pengalaman langsung, kreativitas, dan hubungan yang positif dengan lingkungan sekitarnya.</p></div>
+<div class="admission-grid">
+<article class="info-card"><div class="number">01</div><h3>Child-Centered Learning</h3><p>Anak diberi ruang untuk bertanya, mencoba, bereksplorasi, dan mengembangkan minatnya melalui pendekatan Reggio Emilia.</p></article>
+<article class="info-card"><div class="number">02</div><h3>Meaningful Experiences</h3><p>Kegiatan belajar dirancang agar anak memperoleh pengalaman nyata melalui bermain, proyek, seni, dan eksplorasi lingkungan.</p></article>
+<article class="info-card"><div class="number">03</div><h3>Growing Together</h3><p>Sekolah dan keluarga membangun komunikasi serta kolaborasi untuk mendukung proses tumbuh kembang setiap anak.</p></article>
+</div></div></section>
+<section class="admission-section soft" id="programs"><div class="container"><div class="section-heading"><span class="eyebrow">CHOOSE YOUR PROGRAM</span><h2>Find the Right <em>Class.</em></h2><p>Pilih kelompok belajar yang sesuai dengan tahap perkembangan anak. Informasi usia berikut dapat disesuaikan dengan kebijakan penerimaan sekolah.</p></div>
+<div class="admission-grid">
+<article class="program-card"><span class="program-age">Early Years</span><h3>Playgroup</h3><p>Pengalaman awal untuk mengenal lingkungan belajar, membangun kemandirian, berinteraksi, dan bereksplorasi melalui permainan.</p></article>
+<article class="program-card"><span class="program-age">Kindergarten</span><h3>Kindergarten A</h3><p>Mengembangkan rasa ingin tahu, kemampuan sosial, kreativitas, dan keterampilan dasar melalui kegiatan berbasis pengalaman.</p></article>
+<article class="program-card"><span class="program-age">Kindergarten</span><h3>Kindergarten B</h3><p>Mendukung kesiapan anak menuju jenjang berikutnya melalui proyek, eksplorasi, komunikasi, dan pemecahan masalah sederhana.</p></article>
+</div></div></section>
+<section class="admission-section"><div class="container"><div class="section-heading"><span class="eyebrow">HOW TO APPLY</span><h2>The Admission <em>Process.</em></h2><p>Berikut gambaran tahapan pendaftaran peserta didik baru.</p></div>
+<div class="steps">
+<div class="step"><b>01</b><h3>Submit Inquiry</h3><p>Isi formulir minat pendaftaran dan data awal calon peserta didik.</p></div>
+<div class="step"><b>02</b><h3>School Visit</h3><p>Tim sekolah menghubungi orang tua untuk informasi dan jadwal kunjungan.</p></div>
+<div class="step"><b>03</b><h3>Meet &amp; Connect</h3><p>Orang tua dan anak berkenalan dengan lingkungan serta tim sekolah.</p></div>
+<div class="step"><b>04</b><h3>Confirmation</h3><p>Orang tua menerima informasi lanjutan mengenai hasil dan administrasi pendaftaran.</p></div>
+</div></div></section>
+<section class="admission-section soft" id="requirements"><div class="container"><div class="section-heading"><span class="eyebrow">GET READY</span><h2>Registration <em>Checklist.</em></h2><p>Dokumen yang umumnya perlu disiapkan. Daftar final dapat dikonfirmasi kembali kepada pihak sekolah.</p></div>
+<div class="admission-grid">
+<article class="info-card"><div class="number">A</div><h3>Child's Documents</h3><ul><li>Salinan akta kelahiran</li><li>Salinan kartu keluarga</li><li>Pas foto calon peserta didik</li></ul></article>
+<article class="info-card"><div class="number">B</div><h3>Parent's Documents</h3><ul><li>Identitas orang tua/wali</li><li>Nomor telepon aktif</li><li>Alamat email aktif</li></ul></article>
+<article class="info-card"><div class="number">C</div><h3>Additional Information</h3><ul><li>Informasi kesehatan anak yang relevan</li><li>Riwayat pendidikan sebelumnya (jika ada)</li><li>Informasi pendukung lain bila diminta sekolah</li></ul></article>
+</div></div></section>
+<section class="admission-section" id="registration"><div class="container"><div class="section-heading"><span class="eyebrow">START YOUR APPLICATION</span><h2>Online Registration <em>Inquiry.</em></h2><p>Lengkapi formulir berikut untuk menyampaikan minat pendaftaran. Tim sekolah dapat menghubungi orang tua melalui informasi yang diberikan.</p></div>
+<div class="form-shell"><h3>Student &amp; Parent Information</h3>
+<form id="admissionForm">
+<div class="form-group-title">Child's Information</div><div class="form-grid">
+<div class="field"><label for="childName">Nama lengkap anak *</label><input id="childName" name="childName" required placeholder="Nama sesuai dokumen"></div>
+<div class="field"><label for="birthDate">Tanggal lahir *</label><input id="birthDate" name="birthDate" type="date" required></div>
+<div class="field"><label for="gender">Jenis kelamin *</label><select id="gender" name="gender" required><option value="">Pilih salah satu</option><option>Perempuan</option><option>Laki-laki</option></select></div>
+<div class="field"><label for="program">Program yang diminati *</label><select id="program" name="program" required><option value="">Pilih program</option><option>Playgroup</option><option>Kindergarten A</option><option>Kindergarten B</option></select></div>
+</div>
+<div class="form-group-title">Parent / Guardian Information</div><div class="form-grid">
+<div class="field"><label for="parentName">Nama orang tua/wali *</label><input id="parentName" name="parentName" required placeholder="Nama lengkap"></div>
+<div class="field"><label for="relationship">Hubungan dengan anak *</label><select id="relationship" name="relationship" required><option value="">Pilih hubungan</option><option>Ayah</option><option>Ibu</option><option>Wali</option></select></div>
+<div class="field"><label for="phone">Nomor WhatsApp *</label><input id="phone" name="phone" type="tel" required placeholder="08xxxxxxxxxx"></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="nama@email.com"></div>
+<div class="field full"><label for="address">Alamat domisili *</label><textarea id="address" name="address" required placeholder="Alamat lengkap tempat tinggal"></textarea></div>
+<div class="field full"><label for="notes">Catatan atau pertanyaan (opsional)</label><textarea id="notes" name="notes" placeholder="Tuliskan hal yang ingin ditanyakan kepada tim sekolah"></textarea></div>
+</div>
+<p class="form-note">Dengan mengirim formulir ini, orang tua menyampaikan minat pendaftaran dan bersedia dihubungi oleh pihak sekolah. Formulir ini merupakan formulir inquiry awal, bukan konfirmasi penerimaan siswa. Mohon jangan mengirimkan dokumen sensitif melalui formulir ini.</p>
+<button class="button" type="submit">Submit Registration Inquiry</button>
+<div class="form-status" id="formStatus" role="status"></div>
+</form></div></div></section>
+<section class="admission-section"><div class="container"><div class="closing"><h2>Let's Make Their First Steps Meaningful.</h2><p>Ingin mengetahui lebih lanjut sebelum mendaftar? Silakan hubungi tim kami atau kunjungi halaman Contact untuk melihat lokasi sekolah melalui Google Maps.</p></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-grid">
+<div class="footer-brand-block"><img src="assets/logo-lumiere.png" alt="Lumière Preschool"><p>Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.</p></div>
+<div><h3>Explore</h3><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="learning.html">Learning</a><a href="school-life.html">School Life</a></div>
+<div><h3>For Families</h3><a href="parent-info.html">Parent Info</a><a href="admissions.html">Admissions</a><a href="contact.html">Contact</a></div>
+<div><h3>Contact</h3><p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p><p>0812xxxxxxxx<br>info@lumierepreschool.com</p><p>Senin–Jumat, 07.30–15.00 WIB</p></div>
+</div><div class="container footer-bottom"><span>© <span id="year"></span> Lumière Preschool</span><a href="admin/login.html">Admin Login</a></div></footer>
+<script src="script.js"></script>
+<script>
+document.getElementById('admissionForm').addEventListener('submit',function(event){
+ event.preventDefault();
+ const form=new FormData(this);
+ const subject=encodeURIComponent('Registration Inquiry — '+form.get('childName'));
+ const body=encodeURIComponent(
+  'DATA CALON PESERTA DIDIK\nNama anak: '+form.get('childName')+
+  '\nTanggal lahir: '+form.get('birthDate')+
+  '\nJenis kelamin: '+form.get('gender')+
+  '\nProgram: '+form.get('program')+
+  '\n\nDATA ORANG TUA/WALI\nNama: '+form.get('parentName')+
+  '\nHubungan: '+form.get('relationship')+
+  '\nWhatsApp: '+form.get('phone')+
+  '\nEmail: '+form.get('email')+
+  '\nAlamat: '+form.get('address')+
+  '\n\nCatatan: '+(form.get('notes')||'-')
+ );
+ document.getElementById('formStatus').style.display='block';
+ document.getElementById('formStatus').textContent='Aplikasi email akan terbuka untuk mengirim inquiry. Periksa kembali alamat tujuan dan isi pesan sebelum mengirim.';
+ window.location.href='mailto:info@lumierepreschool.com?subject='+subject+'&body='+body;
+});
+</script>
+</body></html>

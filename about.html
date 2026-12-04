@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Lumière Preschool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.about-hero {
+    position: relative;
+    min-height: 420px;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+    background:
+        linear-gradient(
+            rgba(234, 244, 255, 0.30),
+            rgba(234, 244, 255, 0.30)
+        ),
+        url("assets/about-hero-bg.png");
+
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+}
+
+.about-hero .container {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    margin: auto;
+}
+.about-hero .container p {
+    color: #000000 !important;
+}
+.about-hero .kicker {
+    color: #092e4e !important;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+.about-hero .container,.section-intro{max-width:850px;margin:auto;text-align:center}
+.about-hero p,.section-intro p{max-width:730px;margin:0 auto;color:#52647a;line-height:1.85}
+.about-block{padding:78px 0}
+.kicker{display:inline-block;color:#4d83db;font-size:12px;font-weight:900;letter-spacing:1.6px;margin-bottom:12px}
+.story-grid,.philosophy-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-copy p{color:#46566a;line-height:1.9;text-align:justify}
+.story-art,.philosophy-art{min-height:300px;border-radius:36px 85px;background:linear-gradient(145deg,#b9dcfa,#eaf4ff 58%,#f9dde5);display:grid;place-items:center;padding:28px;text-align:center}
+.story-art div{max-width:340px;background:#ffffffd9;padding:30px;border-radius:25px}
+.story-art strong{display:block;font:500 25px Fredoka;color:#2455b5;margin:12px}
+.story-art p{font-size:13px;color:#52647a}
+.vision-mission,.team-section{background:#f5f9ff}
+.vm-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:35px}
+.vm-card{padding:34px;border-radius:26px;background:#e5f1ff}
+.vm-card.mission{background:#fff1d2}
+.vm-card h2{font-size:30px}
+.vm-card p,.vm-card li{color:#4e5e72;line-height:1.85}
+.vm-card ul{padding-left:20px}
+.philosophy-art{font-size:85px}
+.philosophy-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.philosophy-points span{background:#f0f6ff;padding:13px;border-radius:14px;color:#34577f;font-size:13px;font-weight:800}
+.team-note{max-width:780px;margin:30px auto 0;padding:25px;background:white;border:1px dashed #9bbbe8;border-radius:20px;text-align:center;color:#52647a}
+.team-note strong{display:block;font:500 22px Fredoka;color:#2455b5;margin-bottom:6px}
+.highlights-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.highlight{padding:24px;border-radius:22px;background:#f0f6ff;border:1px solid #e2edff}
+.highlight:nth-child(2){background:#fff5dc}.highlight:nth-child(3){background:#fcecf0}.highlight:nth-child(4){background:#eef6ed}.highlight:nth-child(5){background:#f0edfb}.highlight:nth-child(6){background:#e8f6f8}
+.highlight span{font-size:28px}.highlight h3{font-size:20px;color:#2455b5;margin:10px 0}.highlight p{font-size:13px;line-height:1.75;color:#52647a;margin:0}
+@media(max-width:850px){.story-grid,.philosophy-grid,.vm-grid{grid-template-columns:1fr}.highlights-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.about-block{padding:58px 0}.highlights-grid,.philosophy-points{grid-template-columns:1fr}.vm-card{padding:25px}}
+
+/* ABOUT LUMIÈRE SECTION */
+
+.about-intro {
+    position: relative;
+    padding: 100px 0;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0),
+            rgba(255, 255, 255, 0)
+        ),
+        url("./assets/about-intro-bg.jpg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* OUR VISION & MISSION */
+
+.vision-mission {
+    position: relative;
+    min-height: 100vh;
+    padding: 90px 7%;
+    display: flex;
+    align-items: center;
+    background-image: url("./assets/vision-mission-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.vision-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(234, 244, 255, 0);
+}
+
+.vision-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.vision-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.vision-heading .section-number {
+    display: inline-block;
+    color: #2455B5;
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.vision-heading h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 46px;
+    color: #26364A;
+    margin-bottom: 12px;
+}
+
+.vision-heading h2 em {
+    color: #4D83DB;
+}
+
+.vision-heading p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    color: #34443a;
+}
+
+.vision-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1fr;
+    gap: 40px;
+    align-items: start;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.vision-card,
+.mission-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px 28px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+}
+
+.vision-card {
+    background: rgba(234, 244, 255, 0.94);
+}
+
+.mission-card {
+    background: rgba(255, 250, 230, 0.94);
+}
+
+.vision-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #4D83DB;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.vision-card h3,
+.mission-card h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 28px;
+    color: #2455B5;
+    margin-bottom: 18px;
+}
+
+.vision-card p,
+.mission-card li {
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #34443a;
+}
+
+.mission-card ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.mission-card li {
+    padding-left: 5px;
+    margin-bottom: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .vision-mission {
+        min-height: auto;
+        padding: 75px 6%;
+    }
+
+    .vision-heading h2 {
+        font-size: 34px;
+    }
+
+    .vision-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .vision-card,
+    .mission-card {
+        padding: 25px;
+    }
+}
+
+.about-intro-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-intro-text h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 42px;
+    color: #26364A;
+    margin: 12px 0 18px;
+}
+
+.about-intro-text h2 em {
+    color: #4D83DB;
+}
+
+.about-intro-text p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #4A4A4A;
+    margin: 0;
+    text-align: justify !important;
+    text-justify: inter-word;
+}
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.stat-card {
+    min-height: 110px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    transition: transform 0.3s ease;
+}
+
+.stat-number {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.stat-label {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0Spx;
+    font-weight: 700;
+}
+
+.stat-card {
+    min-height: 145px;
+    padding: 24px;
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 9px;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-blue {
+    background: #4D83DB;
+    color: #ffffff;
+}
+
+.stat-light {
+    background: #EAF4FF;
+    color: #2455B5;
+}
+
+.stat-number {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+.stat-label {
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+}
+/* WARNA STATISTIK REGGIO EMILIA DAN SISWA AKTIF */
+.about-stats .stat-card:nth-child(2) .stat-number,
+.about-stats .stat-card:nth-child(3) .stat-number {
+    color: #f8fcff;
+}
+.about-stats .stat-card:nth-child(2),
+.about-stats .stat-card:nth-child(3) {
+    background-color: #97bff3;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .about-intro-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 560px) {
+    .about-intro {
+        padding: 60px 0;
+    }
+
+    .about-stats {
+        gap: 12px;
+    }
+
+    .stat-card {
+        min-height: 120px;
+        padding: 17px;
+    }
+
+    .stat-number {
+        font-size: 27px;
+    }
+}
+
+/* LEARNING THROUGH WONDER - CENTER ALIGNMENT */
+
+.philosophy-section {
+    background: #ffffff;
+    background-image: none;
+    min-height: auto;
+    padding: 90px 7%;
+}
+
+.philosophy-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.philosophy-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.philosophy-content h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 43px;
+    color: #26364A;
+    text-align: center;
+    margin-bottom: 22px;
+    position: relative;
+    top: 15px;
+}
+
+.philosophy-content h2 em {
+    color: #4D83DB;
+}
+
+.philosophy-content > p {
+    max-width: 950px;
+    margin: 0 auto;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    line-height: 1.85;
+    color: #34443a;
+    text-align: justify;
+}
+
+.philosophy-principles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 35px;
+    max-width: 900px;
+    margin: 35px auto 0;
+}
+
+.principle-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    background: transparent;
+    border: none;
+}
+
+.principle-item h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 17px;
+    color: #26364A;
+    text-align: center;
+    margin: 0 0 8px;
+}
+
+.principle-item p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #68788B;
+    text-align: center;
+    margin: 0;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .philosophy-section {
+        padding: 65px 6%;
+    }
+
+    .philosophy-content h2 {
+        font-size: 34px;
+    }
+
+    .philosophy-principles {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+/* OUR TEAM ORGANIZATION CHART */
+
+.team-section {
+    padding: 45px 5% 90px;
+    background: #F4F8FF;
+}
+.team-chart {
+    width: 100%;
+    max-width: 1250px;
+    margin: 45px auto 0;
+    padding: 15px;
+    background: #FFFFFF;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(36, 85, 181, 0.10);
+    overflow: hidden;
+}
+
+.team-chart img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 14px;
+}
+
+@media (max-width: 768px) {
+    .team-section {
+        padding: 65px 5%;
+    }
+
+    .team-chart {
+        padding: 8px;
+        margin-top: 30px;
+        border-radius: 15px;
+        overflow-x: auto;
+    }
+
+    .team-chart img {
+        width: 900px;
+        max-width: none;
+    }
+}
+/* FIX SCHOOL HIGHLIGHTS BOTTOM SPACE */
+
+#highlights {
+    height: auto;
+    min-height: auto;
+    padding-bottom: 90px;
+    overflow: visible;
+}
+
+#highlights .highlights-grid {
+    margin-bottom: 30px;
+}
+</style>
+</head>
+<body>
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Navigasi utama">
+<a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda"><img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool"></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="navLinks">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">About Us <span>⌄</span></button><div class="dropdown-menu">
+<a href="#story">Our Story</a><a href="#vision">Our Vision &amp; Mission</a><a href="#philosophy">Educational Philosophy</a><a href="#team">Our Team</a><a href="#highlights">School Highlights</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Programs <span>⌄</span></button><div class="dropdown-menu"><a href="programs.html#playgroup">Playgroup</a><a href="programs.html#kindergarten-a">Kindergarten A</a><a href="programs.html#kindergarten-b">Kindergarten B</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Learning <span>⌄</span></button><div class="dropdown-menu"><a href="learning.html#approach">Learning Approach</a><a href="learning.html#activities">Learning Activities</a><a href="learning.html#schedule">Daily Schedule</a><a href="learning.html#extracurricular">Extracurricular</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">School Life <span>⌄</span></button><div class="dropdown-menu"><a href="school-life.html#facilities">Facilities</a><a href="school-life.html#gallery">Gallery</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Parent Info <span>⌄</span></button><div class="dropdown-menu"><a href="parent-info.html#calendar">School Calendar</a><a href="parent-info.html#guide">Parent Guide</a><a href="parent-info.html#fees">Tuition &amp; Fees</a><a href="parent-info.html#faq">FAQ</a></div></div>
+<a href="contact.html">Contact</a>
+<a href="developer.html">Website Developer</a>
+</div>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button" aria-label="Ganti bahasa">EN</button><a class="button button-small" href="admissions.html">Apply Now</a></div>
+</nav>
+</header>
+<main>
+<section class="about-hero"><div class="container"><span class="kicker">GET TO KNOW LUMIÈRE</span><p data-id="Setiap anak memiliki cerita dan potensi yang layak untuk tumbuh. Kenali perjalanan, nilai, dan lingkungan belajar yang kami hadirkan di Lumière Preschool." data-en="Every child has a story and potential worth nurturing. Discover the journey, values, and learning environment we create at Lumière Preschool.">Setiap anak memiliki cerita dan potensi yang layak untuk tumbuh. Kenali perjalanan, nilai, dan lingkungan belajar yang kami hadirkan di Lumière Preschool.</p></div></section>
+
+<section class="about-intro" id="about-lumiere">
+    <div class="container about-intro-container">
+
+        <div class="about-intro-text">
+            <span class="kicker"
+                data-id="GET TO KNOW OUR SCHOOL"
+                data-en="GET TO KNOW OUR SCHOOL">
+                GET TO KNOW OUR SCHOOL
+            </span>
+
+            <h2>
+                <span data-id="About" data-en="About">About</span>
+                <em>Lumière.</em>
+            </h2>
+
+            <p
+                data-id="Lumière Preschool merupakan lembaga pendidikan anak usia dini yang menghadirkan lingkungan belajar hangat, kreatif, dan menyenangkan. Kami berkomitmen mendampingi setiap anak dalam mengenali potensi, mengembangkan kreativitas, serta membangun rasa percaya diri sejak usia dini."
+                data-en="Lumière Preschool is an early childhood education institution that provides a warm, creative, and joyful learning environment. We are committed to guiding every child in discovering their potential, developing creativity, and building self-confidence from an early age.">
+                Lumière Preschool merupakan lembaga pendidikan anak usia dini yang menghadirkan lingkungan belajar hangat, kreatif, dan menyenangkan. Kami berkomitmen mendampingi setiap anak dalam mengenali potensi, mengembangkan kreativitas, serta membangun rasa percaya diri sejak usia dini.
+            </p>
+        </div>
+
+                <div class="about-stats">
+
+    <div class="stat-card stat-blue">
+        <span class="stat-number">2018</span>
+        <span class="stat-label"
+              data-id="Sejak Berdiri"
+              data-en="Established Since">
+            Established Since
+        </span>
+    </div>
+
+    <div class="stat-card stat-light">
+        <span class="stat-number">Reggio Emilia</span>
+        <span class="stat-label"
+              data-id="Pendekatan Pembelajaran"
+              data-en="Learning Approach">
+            Learning Approach
+        </span>
+    </div>
+
+    <div class="stat-card stat-light">
+        <span class="stat-number">92</span>
+        <span class="stat-label"
+              data-id="Siswa Aktif"
+              data-en="Active Students">
+            Active Students
+        </span>
+    </div>
+
+    <div class="stat-card stat-blue">
+        <span class="stat-number">520</span>
+        <span class="stat-label"
+              data-id="Jumlah Alumni"
+              data-en="Our Alumni">
+            Our Alumni
+        </span>
+    </div>
+
+</div>
+
+</section>
+
+<!-- OUR VISION & MISSION -->
+<section class="vision-mission" id="vision-mission">
+    <div class="vision-overlay"></div>
+
+    <div class="vision-container">
+        <div class="vision-heading">
+
+            <h2>Our Vision & <em>Mission.</em></h2>
+
+            <p data-id="Arah yang menjadi dasar dalam mendampingi proses tumbuh dan belajar setiap anak."
+               data-en="The foundation that guides us in supporting every child's growth and learning journey.">
+                Arah yang menjadi dasar dalam mendampingi proses tumbuh dan belajar setiap anak.
+            </p>
+        </div>
+
+        <div class="vision-content">
+
+            <!-- OUR VISION -->
+            <div class="vision-card">
+                <h3>Our Vision</h3>
+
+                <p data-id="Menjadi lingkungan pendidikan anak usia dini yang mendukung tumbuh kembang anak secara utuh, menghargai keunikan setiap individu, serta menumbuhkan rasa ingin tahu, kreativitas, dan kemandirian."
+                   data-en="To become an early childhood learning environment that supports holistic development, values every child's uniqueness, and nurtures curiosity, creativity, and independence.">
+                    Menjadi lingkungan pendidikan anak usia dini yang mendukung tumbuh kembang anak secara utuh, menghargai keunikan setiap individu, serta menumbuhkan rasa ingin tahu, kreativitas, dan kemandirian.
+                </p>
+            </div>
+
+            <!-- OUR MISSION -->
+            <div class="mission-card">
+                <h3>Our Mission</h3>
+
+                <ul>
+                    <li data-id="Menciptakan lingkungan belajar yang aman, hangat, dan mendorong eksplorasi."
+                        data-en="Creating a safe, warm learning environment that encourages exploration.">
+                        Menciptakan lingkungan belajar yang aman, hangat, dan mendorong eksplorasi.
+                    </li>
+
+                    <li data-id="Menghadirkan kegiatan belajar yang berpusat pada anak dan sesuai tahap perkembangannya."
+                        data-en="Providing child-centered learning activities suited to each developmental stage.">
+                        Menghadirkan kegiatan belajar yang berpusat pada anak dan sesuai tahap perkembangannya.
+                    </li>
+
+                    <li data-id="Mendorong kreativitas, komunikasi, kolaborasi, dan kemandirian anak."
+                        data-en="Encouraging children's creativity, communication, collaboration, and independence.">
+                        Mendorong kreativitas, komunikasi, kolaborasi, dan kemandirian anak.
+                    </li>
+
+                    <li data-id="Membangun kerja sama yang positif antara sekolah dan keluarga."
+                        data-en="Building positive partnerships between the school and families.">
+                        Membangun kerja sama yang positif antara sekolah dan keluarga.
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<div class="philosophy-content">
+
+    <h2>Learning Through <em>Wonder.</em></h2>
+
+    <p>
+        Filosofi pendidikan Lumière Preschool terinspirasi oleh pendekatan Reggio Emilia. Kami memandang anak sebagai individu yang aktif, memiliki rasa ingin tahu, dan mampu membangun pemahaman melalui pengalaman serta interaksi dengan lingkungan. Guru berperan sebagai pendamping yang mengamati minat anak, mengajukan pertanyaan pemantik, dan menyiapkan lingkungan yang mendorong eksplorasi. Anak diberi ruang untuk mengekspresikan gagasan melalui seni, gerak, bahasa, dan kegiatan proyek.
+    </p>
+
+    <div class="philosophy-principles">
+
+        <div class="principle-item">
+            <h3>Child-Centered Learning</h3>
+            <p>Pembelajaran yang berpusat pada anak.</p>
+        </div>
+
+        <div class="principle-item">
+            <h3>Learning Through Exploration</h3>
+            <p>Belajar melalui pengalaman dan eksplorasi.</p>
+        </div>
+
+        <div class="principle-item">
+            <h3>The Environment as Teacher</h3>
+            <p>Lingkungan sebagai bagian dari proses belajar.</p>
+        </div>
+
+        <div class="principle-item">
+            <h3>Many Ways to Express Ideas</h3>
+            <p>Beragam cara anak mengekspresikan gagasan.</p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- OUR TEAM -->
+<section class="about-block team-section" id="team">
+
+    <div class="container">
+
+        <div class="section-intro">
+
+
+            <h2>The People Behind <em>Every Discovery.</em></h2>
+
+            <p>
+                Kenali tim Lumière Preschool yang bekerja sama
+                dalam menciptakan lingkungan belajar yang hangat,
+                kreatif, dan menyenangkan bagi setiap anak.
+            </p>
+        </div>
+
+        <div class="team-chart">
+            <img
+                src="assets/lumiere-team-structure.png"
+                alt="Lumière Preschool Organizational Team Structure">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SCHOOL HIGHLIGHTS -->
+<section class="about-block" id="highlights">
+
+    <div class="container">
+
+        <div class="section-intro">
+            <h2>Little Things That Make <em>Us Special.</em></h2>
+
+            <p data-id="Beberapa hal yang menjadi perhatian dan ciri khas pengalaman belajar di Lumière Preschool."
+               data-en="A few things that shape the learning experience at Lumière Preschool.">
+                Beberapa hal yang menjadi perhatian dan ciri khas pengalaman belajar di Lumière Preschool.
+            </p>
+        </div>
+
+        <div class="highlights-grid">
+
+            <article class="highlight">
+                <span>🧩</span>
+                <h3>Reggio Emilia Inspired</h3>
+                <p data-id="Pembelajaran yang memberi ruang bagi rasa ingin tahu, eksplorasi, dan gagasan anak."
+                   data-en="Learning that makes room for children's curiosity, exploration, and ideas.">
+                    Pembelajaran yang memberi ruang bagi rasa ingin tahu, eksplorasi, dan gagasan anak.
+                </p>
+            </article>
+
+            <article class="highlight">
+                <span>🎨</span>
+                <h3>Creative Atelier</h3>
+                <p data-id="Ruang dan kegiatan berkarya untuk mencoba berbagai bahan, media, dan cara berekspresi."
+                   data-en="Creative spaces and activities to explore different materials, media, and forms of expression.">
+                    Ruang dan kegiatan berkarya untuk mencoba berbagai bahan, media, dan cara berekspresi.
+                </p>
+            </article>
+
+            <article class="highlight">
+                <span>🌱</span>
+                <h3>Child-Centered</h3>
+                <p data-id="Kegiatan belajar memperhatikan minat, kebutuhan, dan tahap perkembangan setiap anak."
+                   data-en="Learning experiences consider each child's interests, needs, and developmental stage.">
+                    Kegiatan belajar memperhatikan minat, kebutuhan, dan tahap perkembangan setiap anak.
+                </p>
+            </article>
+
+            <article class="highlight">
+                <span>🤝</span>
+                <h3>Family Partnership</h3>
+                <p data-id="Membangun komunikasi dan kerja sama yang positif antara sekolah dan keluarga."
+                   data-en="Building positive communication and partnership between school and families.">
+                    Membangun komunikasi dan kerja sama yang positif antara sekolah dan keluarga.
+                </p>
+            </article>
+
+            <article class="highlight">
+                <span>🔎</span>
+                <h3>Learning by Exploring</h3>
+                <p data-id="Anak belajar melalui pengamatan, percobaan, percakapan, dan pengalaman langsung."
+                   data-en="Children learn through observation, experimentation, conversation, and hands-on experiences.">
+                    Anak belajar melalui pengamatan, percobaan, percakapan, dan pengalaman langsung.
+                </p>
+            </article>
+
+            <article class="highlight">
+                <span>💙</span>
+                <h3>Warm Environment</h3>
+                <p data-id="Lingkungan belajar yang dirancang agar anak merasa diterima, aman, dan percaya diri."
+                   data-en="A learning environment designed to help children feel welcomed, safe, and confident.">
+                    Lingkungan belajar yang dirancang agar anak merasa diterima, aman, dan percaya diri.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+<footer class="footer"><div class="container footer-grid">
+<div class="footer-brand-block"><img src="assets/logo-lumiere.png" alt="Lumière Preschool"><p data-en="A joyful place to explore, create, discover, and grow." data-id="Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.">Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.</p></div>
+<div><h3>Explore</h3><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="learning.html">Learning</a><a href="school-life.html">School Life</a></div>
+<div><h3>For Families</h3><a href="parent-info.html">Parent Info</a><a href="admissions.html">PPDB / Admission</a><a href="tuition.html">Tuition &amp; Fees</a></div>
+<div><h3>Contact</h3><p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p><p>0812xxxxxxxx<br>info@lumierepreschool.com</p><p>Senin–Jumat, 07.30–15.00 WIB</p></div>
+</div><div class="container footer-bottom"><span>© <span id="year"></span> Lumière Preschool</span><a href="admin/login.html">Admin Login</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

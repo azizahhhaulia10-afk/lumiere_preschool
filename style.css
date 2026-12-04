@@ -1,0 +1,728 @@
+:root{--royal:#4D83DB;--deep:#2455B5;--sky:#79B8EF;--baby:#B9DCFA;--peri:#C8D5F5;--ice:#EAF4FF;--ink:#26364A;--muted:#68788B;--white:#fff;--yellow:#FFD66B;--pink:#F9DDE5;--sage:#DDEBDD;--shadow:0 16px 40px rgba(36,85,181,.12)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font-family:"Nunito",sans-serif;line-height:1.7;background:#fff}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.section-pad{padding:88px 0}
+h1,h2,h3{font-family:"Fredoka",sans-serif;font-weight:500;line-height:1.13;margin:0 0 18px}
+h1{font-size:clamp(42px,5vw,68px);color:var(--deep);letter-spacing:-1.5px}
+h1 em,h2 em{font-style:normal;color:var(--royal)}
+h2{font-size:clamp(34px,4vw,48px);color:var(--deep)}
+p{margin:0 0 18px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);box-shadow:0 4px 22px rgba(36,85,181,.07)}
+.navbar{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand img{width:154px;height:72px;object-fit:contain}
+.nav-links{display:flex;align-items:center;gap:17px;font-size:13px;font-weight:900;color:var(--deep)}
+.nav-links>a,.drop-trigger{padding:12px 0;white-space:nowrap}
+.nav-links>a:hover,.drop-trigger:hover,.nav-links .active{color:var(--royal)}
+.drop-trigger{border:0;background:none;color:var(--deep);font-weight:900;cursor:pointer}
+.drop-trigger span{margin-left:4px;color:var(--royal)}
+.dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% + 5px);left:-16px;min-width:205px;padding:9px;background:#fff;border:1px solid #e5efff;border-radius:15px;box-shadow:var(--shadow)}
+.dropdown:hover .dropdown-menu,.dropdown:focus-within .dropdown-menu,.dropdown.open .dropdown-menu{display:block}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:9px;font-size:13px;color:var(--ink)}
+.dropdown-menu a:hover{background:var(--ice);color:var(--deep)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.language-toggle{width:38px;height:38px;border:1px solid #d8e7ff;border-radius:50%;background:var(--ice);color:var(--deep);font-weight:900;font-size:11px;cursor:pointer}
+.button{display:inline-flex;align-items:center;justify-content:center;background:var(--royal);color:white;padding:13px 24px;border-radius:30px;font-weight:900;font-size:14px;box-shadow:0 7px 0 rgba(36,85,181,.12);transition:.2s}
+.button:hover{background:var(--deep);transform:translateY(-2px)}
+.button-small{padding:10px 17px;font-size:12px}
+.button-outline{background:transparent;color:var(--deep);border:1.5px solid var(--royal);box-shadow:none}
+.button-outline:hover{color:white}
+.menu-toggle{display:none;border:0;background:var(--ice);color:var(--deep);border-radius:10px;padding:8px 12px;font-size:21px;cursor:pointer}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:74px 0 118px;background:linear-gradient(115deg,#fff 0%,#fff 42%,#f5faff 100%)}
+.hero-wash{position:absolute;inset:0;background:radial-gradient(ellipse at 88% 40%,rgba(185,220,250,.35),transparent 48%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:50px}
+.hero-copy{position:relative;z-index:2;padding:16px 0}
+.eyebrow{display:inline-block;color:var(--royal);font-size:12px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:13px}
+.hero-lead{max-width:510px;color:var(--muted);font-size:17px;line-height:1.85;margin:20px 0 28px}
+.hero-buttons{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.text-link{color:var(--deep);font-weight:900;font-size:14px}
+.text-link:hover{text-decoration:underline}
+.hero-note{display:flex;align-items:center;gap:10px;margin-top:30px;color:var(--muted);font-size:12px;font-weight:800}
+.hero-note span:first-child{font-size:23px;color:#e9b84b}
+.hero-visual{height:480px;position:relative;border-radius:34px 120px 34px 120px;overflow:visible}
+.hero-visual:before{content:"";position:absolute;inset:-18px 22px 18px -18px;border:2px solid rgba(77,131,219,.2);border-radius:34px 120px 34px 120px}
+.hero-visual>img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:34px 120px 34px 120px;box-shadow:var(--shadow)}
+.floating-card{position:absolute;z-index:2;background:white;border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:9px;font-size:12px;color:var(--deep)}
+.floating-card span{font-size:22px}
+.floating-top{top:35px;left:-34px}
+.floating-bottom{bottom:30px;right:-28px}
+.hero-decor{position:absolute;color:#f2c34f;opacity:.7;z-index:0}
+.decor-star{font-size:42px;left:5%;top:10%}
+.decor-sun{font-size:66px;right:4%;top:8%}
+.hero-wave{position:absolute;bottom:-1px;left:0;width:100%;height:80px;background:var(--ice);clip-path:ellipse(62% 55% at 50% 100%);z-index:-1}
+.welcome{background:#DCEEFF}
+.welcome-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:80px}
+.art-sticker{position:absolute;right:0;bottom:8px;background:var(--yellow);padding:16px 22px;border-radius:18px;font-family:"Fredoka";font-size:18px;color:#5b4a22;transform:rotate(4deg)}
+.section-copy p,.section-heading p{color:var(--muted);font-size:15px;line-height:1.9}
+.program-preview{background:var(--ice)}
+.section-heading{text-align:center;max-width:730px;margin:0 auto 42px}
+.section-heading p{max-width:620px;margin:0 auto}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.program-card{padding:27px;border-radius:24px;min-height:250px;box-shadow:0 8px 24px rgba(36,85,181,.06);transition:.25s}
+.program-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-blue{background:#dcecfb}
+.card-yellow{background:#fff1c8}
+.card-pink{background:#f9e2e8}
+.card-icon{display:block;font-size:38px;margin-bottom:10px}
+.age{font-size:10px;letter-spacing:1.5px;font-weight:900;color:var(--deep)}
+.program-card h3{font-size:25px;color:var(--deep);margin:7px 0}
+.program-card p{font-size:13px;color:#596b80;line-height:1.8}
+.center-action{text-align:center;margin-top:34px}
+.approach-preview{background:#fff}
+.approach-panel{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:70px;background:#f5f9ff;padding:55px;border-radius:34px}
+.approach-art{min-height:230px;border-radius:28px;background:linear-gradient(135deg,#b9dcfa,#eaf4ff);display:flex;align-items:center;justify-content:center;gap:14px;font-size:52px}
+.approach-art span:nth-child(2){transform:translateY(-28px)}
+.approach-art span:nth-child(3){transform:translateY(22px)}
+.school-life-preview{background:#fff}
+.life-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.life-card{min-height:210px;border-radius:24px;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;transition:.2s}
+.life-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.life-card span{font-size:40px;margin-bottom:auto}
+.life-card strong{font:500 25px "Fredoka";color:var(--deep)}
+.life-card small{color:#52667d;font-weight:700}
+.life-facility{background:#e4f0ff}
+.life-gallery{background:#fce9ee}
+.life-activities{background:#fff2ce}
+.admission-cta{background:linear-gradient(120deg,#2455b5,#4d83db);text-align:center;color:white}
+.cta-inner{max-width:720px}
+.admission-cta .eyebrow,.admission-cta h2,.admission-cta h2 em{color:white}
+.admission-cta p{color:#eaf4ff;margin:0 auto 25px;max-width:560px}
+.admission-cta .button{background:#fff;color:var(--deep);box-shadow:none}
+.footer{background:#173d78;color:#fff;padding:54px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px}
+.footer-brand-block img{width:160px;height:90px;object-fit:contain;object-position:left center}
+.footer p,.footer a{font-size:12px;color:#e3edff;display:block;margin:7px 0}
+.footer h3{font-size:18px;color:#fff;margin-bottom:14px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.2);margin-top:30px;padding-top:16px;display:flex;justify-content:space-between;gap:15px;font-size:11px}
+.footer-bottom a{margin:0}
+.footer-bottom a:hover,.footer a:hover{color:#ffdc7b}
+@media (max-width:1100px){
+  .nav-links{gap:11px;font-size:12px}
+  .navbar{gap:12px}
+  .brand img{width:130px}
+  .hero-grid{gap:30px}
+  .hero-visual{height:420px}
+}
+@media (max-width:850px){
+  .navbar{min-height:76px}
+  .menu-toggle{display:block;margin-left:auto}
+  .nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:16px 24px 22px;box-shadow:var(--shadow);align-items:stretch;flex-direction:column;gap:2px;max-height:calc(100vh - 76px);overflow:auto}
+  .nav-links.open{display:flex}
+  .nav-links>a,.drop-trigger{display:block;width:100%;text-align:left;padding:11px 0}
+  .dropdown-menu{position:static;box-shadow:none;border:0;background:var(--ice);margin:3px 0 8px;padding:6px 10px}
+  .nav-actions .button{display:none}
+  .hero{padding:55px 0 100px}
+  .hero-grid,.welcome-grid,.approach-panel{grid-template-columns:1fr}
+  .hero-copy{order:1}
+  .hero-visual{order:2;width:92%;margin:10px auto 0;height:390px}
+  .welcome-grid{gap:30px}
+  .welcome-art{order:2}
+  .approach-panel{gap:30px;padding:35px}
+  .program-grid,.footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .container{width:calc(100% - 34px)}
+  .section-pad{padding:65px 0}
+  .brand img{width:122px;height:64px}
+  .hero{padding-top:42px}
+  .hero h1{font-size:43px}
+  .hero-lead{font-size:15px}
+  .hero-visual{height:290px;width:94%;border-radius:25px 75px 25px 75px}
+  .hero-visual>img{border-radius:25px 75px 25px 75px}
+  .floating-top{left:-12px;top:20px}
+  .floating-bottom{right:-12px;bottom:15px}
+  .floating-card{font-size:10px;padding:9px 11px}
+  .program-grid,.life-grid{grid-template-columns:1fr}
+  .program-card{min-height:0}
+  .welcome-photo-placeholder{height:250px}
+  .art-sticker{right:-3px}
+  .approach-panel{padding:25px}
+  .approach-art{min-height:180px;font-size:40px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .footer-bottom{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+/* NAVBAR REVISION 01: Royal Blue header with white navigation */
+.site-header{background:#2455B5;box-shadow:0 4px 20px rgba(20,55,125,.18);border-bottom:1px solid rgba(255,255,255,.12)}
+.nav-links{color:#fff}
+.nav-links>a,
+.drop-trigger{color:#fff}
+.nav-links>a:hover,
+.drop-trigger:hover,
+.nav-links .active{color:#dcecff}
+.drop-trigger span{color:#fff}
+.dropdown-menu{background:#fff;border:1px solid #dce9ff;box-shadow:0 14px 30px rgba(13,45,105,.2)}
+.dropdown-menu a{color:#2455B5}
+.dropdown-menu a:hover{background:#EAF4FF;color:#173d78}
+.language-toggle{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff}
+.language-toggle:hover{background:rgba(255,255,255,.25)}
+.nav-actions .button,
+.nav-actions .button-small{background:#fff;color:#2455B5;box-shadow:0 6px 0 rgba(10,38,95,.16)}
+.nav-actions .button:hover,
+.nav-actions .button-small:hover{background:#EAF4FF;color:#173d78}
+@media (max-width:850px){
+  .nav-links{background:#2455B5}
+  .nav-links>a,
+  .drop-trigger{color:#fff}
+  .dropdown-menu{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12)}
+  .dropdown-menu a{color:#fff}
+  .dropdown-menu a:hover{background:rgba(255,255,255,.16);color:#fff}
+}
+.hero-tagline{font-family:"Fredoka", sans-serif;font-size:clamp(21px, 2.3vw, 30px);font-weight:500;color:var(--royal);margin:-8px 0 15px}
+.hero-lead{color:#13161b;text-align:justify}
+/* HERO FULL IMAGE - MEDIUM SIZE */
+.hero{position:relative;height:580px;min-height:580px;display:flex;align-items:center;overflow:hidden;background:#2455B5}
+.hero-grid{display:block;position:static}
+.hero-visual{position:absolute;inset:0;width:100%;height:100%;margin:0;border-radius:0;overflow:hidden;z-index:0}
+.hero-visual > img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.hero-copy{position:relative;z-index:2;max-width:570px;padding:40px 0}
+.hero{height:656px;min-height:656px}
+@media (max-width: 850px){
+  .hero{height:616px;min-height:616px}
+}
+@media (max-width: 560px){
+  .hero{height:596px;min-height:596px}
+}
+.hero-note{color:#494238}
+.hero-note span:first-child{color:#56b4f3}
+.hero-buttons .text-link,.hero-buttons .text-link{font-size:16px}
+/* WELCOME SECTION */
+.welcome{background:#d1e8ff}
+.welcome-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}
+#welcome .welcome-art{position:relative;width:100%;max-width:540px;margin:0 auto}
+#welcome .welcome-photo-frame{position:relative;width:100%;aspect-ratio:3 / 2}
+#welcome .welcome-photo{position:absolute;width:95.5%;height:95.5%;top:2.25%;left:2.25%;object-fit:cover;object-position:center;z-index:1}
+#welcome .welcome-frame-overlay{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:2;pointer-events:none}
+/* RESPONSIVE */
+@media (max-width: 850px){
+  .welcome-grid{grid-template-columns:1fr;gap:35px}
+  .welcome-art{order:0}
+}
+#welcome .section-copy h2{font-size:34px;line-height:1.2;max-width:550px}
+#welcome .section-copy p{text-align:justify;text-justify:inter-word}
+#welcome .section-copy p{color:#2d3237}
+#welcome .eyebrow{font-size:16px}
+#welcome .welcome-tagline{font-size:16px;color:#2455B5}
+
+/* SECTION 4 - LEARNING APPROACH */
+.approach-section {
+    position: relative;
+    isolation: isolate;
+    padding: 65px 0 50px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+/* HEADING */
+.approach-heading {
+    text-align: center;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.approach-heading .eyebrow {
+    display: inline-block;
+    color: #4D83DB;
+    font-family: "Nunito", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 12px;
+}
+
+.approach-heading h2 {
+    font-family: "Fredoka", sans-serif;
+    font-size: clamp(30px, 3.5vw, 46px);
+    line-height: 1.2;
+    color: #2455B5;
+    margin: 0 0 16px;
+}
+
+.approach-heading p {
+    max-width: 850px;
+    margin: 0 auto;
+    color: #2D3237;
+    font-family: "Nunito", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* LINK */
+.approach-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2455B5;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+/* PANORAMA IMAGE */
+.approach-panorama {
+    width: 100%;
+    height: 280px;
+    margin: 35px auto 0;
+    overflow: hidden;
+    border-radius: 30px;
+    background-image: url("assets/learning-approach-panorama.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .approach-section {
+        padding: 50px 0;
+    }
+
+    .approach-panorama {
+        height: 190px;
+        border-radius: 22px;
+    }
+
+    .approach-heading p {
+        font-size: 14px;
+    }
+}
+
+/* GALLERY SECTION BACKGROUND */
+#gallery{position:relative;isolation:isolate;background:radial-gradient(circle at 10% 15%, rgba(121, 184, 239, 0.18), transparent 25%),
+    radial-gradient(circle at 90% 85%, rgba(248, 223, 141, 0.22), transparent 25%),
+    linear-gradient(180deg, #EAF4FF 0%, #FFFDF7 55%, #F5F8ED 100%);overflow:hidden}
+/* SCHOOL LIFE PREVIEW */
+.school-life-preview{position:relative;isolation:isolate;min-height:88vh;box-sizing:border-box;display:flex;align-items:center;background-image:url("assets/NAMA-FILE-GAMBAR.png");background-size:100% 100%;background-position:center;background-repeat:no-repeat;padding-top:20px;padding-bottom:100px}
+/* POSISI JUDUL DAN KARTU */
+.school-life-preview .container{width:100%;transform:translate(-40px, -105px)}
+/* UKURAN KOTAK SCHOOL LIFE */
+.school-life-preview .life-grid{display:flex;justify-content:center;gap:18px}
+.school-life-preview .life-card{flex:0 1 250px;width:250px;max-width:250px;height:80px;min-height:80px;padding:10px 14px;box-sizing:border-box}
+/* UKURAN TULISAN */
+.school-life-preview .life-card strong{font-size:15px}
+.school-life-preview .life-card small{font-size:12px}
+/* GESER KHUSUS KOTAK OUR FACILITIES */
+.school-life-preview .life-facility{transform:translateX(-30px)}
+/* GESER KHUSUS KOTAK DAILY ACTIVITIES */
+.school-life-preview .life-activities{transform:translateX(80px)}
+/* GESER KHUSUS KOTAK OUR GALLERY */
+.school-life-preview .life-gallery{transform:translateX(20px)}
+/* SAMAKAN POSISI TULISAN OUR GALLERY DAN DAILY ACTIVITIES */
+.school-life-preview .life-gallery strong,
+.school-life-preview .life-gallery small,
+.school-life-preview .life-activities strong,
+.school-life-preview .life-activities small {
+  position: static;
+  top: auto;
+}
+
+/* =========================================
+   PROGRAM PREVIEW
+   Gambar di atas, teks di bawah
+========================================= */
+
+#program-preview {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: auto;
+  overflow: hidden;
+  padding: 75px 0 0px;
+  background: #ffffff !important;
+  background-image: none !important;
+}
+
+#program-preview .container {
+  position: relative;
+  z-index: 2;
+}
+
+#program-preview .program-decoration {
+  display: none !important;
+}
+
+#program-preview .section-heading {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+#program-preview .section-heading .eyebrow {
+  color: #4D83DB;
+}
+
+#program-preview .section-heading h2 {
+  color: #2455B5;
+  font-size: clamp(32px, 3.5vw, 48px);
+  line-height: 1.2;
+  margin: 10px 0 14px;
+}
+
+#program-preview .section-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #26364A;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+#program-preview .program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 45px;
+  margin-top: 25px;
+}
+
+#program-preview .program-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  text-align: center;
+  position: relative;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#program-preview .program-card:hover {
+  transform: translateY(-3px) !important;
+}
+
+#program-preview .program-card-top,
+#program-preview .card-decoration {
+  display: none !important;
+}
+
+#program-preview .program-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.95 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+  margin: 0 0 12px;
+}
+
+#program-preview .program-card .age {
+  display: inline-block;
+  margin: 0 0 5px !important;
+  padding: 0;
+  color: #2455B5;
+  background: transparent;
+  border-radius: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  transform: none !important;
+}
+
+#program-preview .program-card h3 {
+  margin: 3px 0 8px !important;
+  color: #2455B5;
+  font-family: "Fredoka", sans-serif;
+  font-size: clamp(22px, 2vw, 27px);
+  line-height: 1.25;
+  transform: none !important;
+}
+
+#program-preview .program-card p {
+  max-width: 360px;
+  margin: 0 auto !important;
+  color: #343B45;
+  font-family: "Nunito", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+  transform: none !important;
+}
+
+#program-preview .center-action {
+  position: relative;
+  z-index: 3;
+  margin: 25px 0 0 !important;
+  text-align: center;
+}
+
+/* Gelombang biru bertingkat di bagian bawah */
+#program-preview .program-bottom-decoration {
+  display: block !important;
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#program-preview .program-bottom-decoration .wave {
+  position: absolute;
+  display: block;
+  left: -10%;
+  width: 120%;
+  height: 130px;
+  border-radius: 50% 50% 0 0 / 40% 45% 0 0;
+}
+
+#program-preview .wave-back {
+  bottom: 25px;
+  background: #EAF4FF;
+  transform: rotate(-3deg);
+}
+
+#program-preview .wave-middle {
+  bottom: -5px;
+  background: #CFE5FB;
+  transform: rotate(2deg);
+}
+
+#program-preview .wave-front {
+  bottom: -40px;
+  background: #A9D0F4;
+  transform: rotate(-1deg);
+}
+
+
+/* =========================================
+   SCHOOL LIFE PREVIEW
+   Kartu teks di atas gambar
+========================================= */
+
+.school-life-preview {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  min-height: auto;
+  padding: 75px 0 85px;
+  background: #EAF4FF !important;
+  background-image: none !important;
+}
+
+.school-life-preview .container {
+  width: min(1180px, calc(100% - 48px));
+  transform: none !important;
+}
+
+.school-life-preview .section-heading {
+  text-align: center;
+  margin: 0 auto 35px;
+}
+
+.school-life-preview .section-heading h2 {
+  color: #2455B5;
+}
+
+.school-life-preview .life-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 35px;
+}
+
+.school-life-preview .life-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 14px;
+}
+
+.school-life-preview .life-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  flex: none;
+  max-width: none;
+  padding: 11px 16px;
+  border-radius: 18px;
+  box-sizing: border-box;
+  transform: none !important;
+  box-shadow: none;
+}
+
+.school-life-preview .life-card:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: var(--shadow);
+}
+
+.school-life-preview .life-card strong {
+  display: block;
+  margin: 0 0 3px;
+  color: #2455B5;
+  font-family: "Fredoka", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.school-life-preview .life-card small {
+  display: block;
+  position: static !important;
+  top: auto !important;
+  color: #40536A;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.school-life-preview .life-facility {
+  background: #E2EEFF;
+}
+
+.school-life-preview .life-gallery {
+  background: #FCE8EE;
+}
+
+.school-life-preview .life-activities {
+  background: #FFF1CC;
+}
+
+.school-life-preview .life-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.55 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+}
+
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  #program-preview {
+    padding: 65px 0 135px;
+  }
+
+  #program-preview .program-grid {
+    gap: 25px;
+  }
+
+  .school-life-preview .life-grid {
+    gap: 22px;
+  }
+}
+
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  #program-preview {
+    padding: 58px 0 120px;
+  }
+
+  #program-preview .section-heading {
+    margin-bottom: 28px;
+  }
+
+  #program-preview .section-heading h2 {
+    font-size: 34px;
+  }
+
+  #program-preview .section-heading p {
+    font-size: 14px;
+  }
+
+  #program-preview .program-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  #program-preview .program-card {
+    width: 100%;
+  }
+
+  #program-preview .program-image {
+    aspect-ratio: 1.65 / 1;
+    border-radius: 18px;
+  }
+
+  #program-preview .program-card .age {
+    font-size: 13px;
+  }
+
+  #program-preview .program-card h3 {
+    font-size: 25px;
+  }
+
+  #program-preview .program-card p {
+    font-size: 13px;
+  }
+
+  #program-preview .center-action {
+    margin-top: 22px !important;
+  }
+
+  #program-preview .program-bottom-decoration {
+    height: 110px;
+  }
+
+  #program-preview .program-bottom-decoration .wave {
+    height: 95px;
+  }
+
+  .school-life-preview {
+    padding: 58px 0 65px;
+  }
+
+  .school-life-preview .container {
+    width: calc(100% - 34px);
+  }
+
+  .school-life-preview .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .school-life-preview .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .school-life-preview .life-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .school-life-preview .life-item {
+    gap: 13px;
+  }
+
+  .school-life-preview .life-card {
+    padding: 11px 16px;
+    border-radius: 16px;
+  }
+
+  .school-life-preview .life-card strong {
+    font-size: 17px;
+  }
+
+  .school-life-preview .life-card small {
+    font-size: 12px;
+  }
+
+  .school-life-preview .life-image {
+    aspect-ratio: 1.55 / 1;
+    border-radius: 16px;
+  }
+}

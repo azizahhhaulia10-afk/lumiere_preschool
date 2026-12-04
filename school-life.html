@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jelajahi fasilitas dan kehidupan sehari-hari di Lumière Preschool.">
+<title>School Life | Lumière Preschool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+/* SCHOOL LIFE PAGE */
+.school-hero{position:relative;min-height:390px;padding:95px 20px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(234,244,255,.42),rgba(234,244,255,.42)),url("assets/life-at-lumiere-hero.jpg");background-size:cover;background-position:center 45%;background-repeat:no-repeat}
+.school-hero .container{position:relative;z-index:1;max-width:850px;margin:auto}
+.school-hero .kicker{color:#2455B5;font-size:14px;font-weight:800;letter-spacing:2px}
+.school-hero h1{font-family:'Fredoka',sans-serif;color:#26364A;font-size:clamp(38px,6vw,58px);line-height:1.15;margin:12px 0}
+.school-hero h1 em{color:#4D83DB}
+.school-hero p{max-width:720px;margin:0 auto;color:#030303;line-height:1.85;font-size:16px}
+.school-intro{padding:75px 0 35px;text-align:center}
+.school-intro .container{max-width:850px}
+.school-intro h2,.facility-copy h2,.gallery-heading h2{font-family:'Fredoka',sans-serif;color:#26364A;font-size:42px;line-height:1.2;margin:8px 0 15px}
+.school-intro h2 em,.facility-copy h2 em,.gallery-heading h2 em{color:#4D83DB}
+.school-intro p,.gallery-heading p{color:#52647A;line-height:1.85;margin:0 auto;max-width:760px}
+.facilities-section{padding:55px 0 75px}
+.facilities-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.facility-card{background:#fff;border:1px solid #E4EDFA;border-radius:24px;overflow:hidden;box-shadow:0 12px 30px rgba(36,85,181,.07)}
+.facility-image{height:210px;position:relative;overflow:hidden;background:#EAF4FF}
+.facility-image img{width:100%;height:100%;object-fit:cover;display:block}
+.facility-copy{padding:21px 21px 24px}
+.facility-copy h3{font-family:'Fredoka',sans-serif;font-size:21px;color:#26364A;margin:0 0 8px}
+.facility-copy p{font-family:'Nunito',sans-serif;color:#43546a;font-size:14px;line-height:1.75;margin:0}
+.gallery-section{padding:75px 0;background:#EAF4FF}
+.gallery-heading{text-align:center;max-width:850px;margin:0 auto 34px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery-item{position:relative;overflow:hidden;border-radius:22px;background:#DCECFB;aspect-ratio:4/3}
+.gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-caption{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.92);color:#26364A;font-family:'Fredoka',sans-serif;font-size:16px;font-weight:500}
+.school-note{padding:70px 0}
+.school-note-card{max-width:900px;margin:auto;text-align:center;padding:40px 32px;background:#F0F6FF;border:1px solid #E2EDFF;border-radius:28px}
+.school-note-card h2{font:600 30px 'Fredoka',sans-serif;color:#2455B5;margin:0 0 12px}
+.school-note-card p{color:#43546A;line-height:1.85;max-width:740px;margin:0 auto}
+@media(max-width:850px){.facilities-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.school-hero{min-height:330px;padding:75px 20px}.school-intro{padding:55px 0 25px}.school-intro h2,.facility-copy h2,.gallery-heading h2{font-size:34px}.facilities-section,.gallery-section{padding:50px 0}.facilities-grid,.gallery-grid{grid-template-columns:1fr}.facility-image{height:220px}.school-note{padding:50px 0}.school-note-card{padding:30px 22px}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top">
+<nav class="navbar container" aria-label="Navigasi utama">
+<a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda"><img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool"></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="navLinks">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">About Us <span>⌄</span></button><div class="dropdown-menu"><a href="about.html">Our Profile</a><a href="about.html#vision">Our Vision &amp; Mission</a><a href="about.html#team">Our Educators</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Programs <span>⌄</span></button><div class="dropdown-menu"><a href="programs.html#playgroup">Playgroup</a><a href="programs.html#kindergarten-a">Kindergarten A</a><a href="programs.html#kindergarten-b">Kindergarten B</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Learning <span>⌄</span></button><div class="dropdown-menu"><a href="learning.html#approach">Learning Approach</a><a href="learning.html#activities">Learning Activities</a><a href="learning.html#schedule">Daily Schedule</a><a href="learning.html#extracurricular">Extracurricular</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">School Life <span>⌄</span></button><div class="dropdown-menu"><a href="#facilities">Facilities</a><a href="#gallery">Gallery</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Parent Info <span>⌄</span></button><div class="dropdown-menu"><a href="parent-info.html#calendar">School Calendar</a><a href="parent-info.html#guide">Parent Guide</a><a href="parent-info.html#fees">Tuition &amp; Fees</a><a href="parent-info.html#faq">FAQ</a></div></div>
+<a href="contact.html">Contact</a>
+<a href="developer.html">Website Developer</a>
+</div>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button" aria-label="Ganti bahasa">EN</button><a class="button button-small" href="admissions.html">Apply Now</a></div>
+</nav>
+</header>
+<main>
+<section class="school-hero">
+<div class="container">
+<span class="kicker">LIFE AT LUMIÈRE</span>
+<h1>A Place to Belong, <em>Explore &amp; Grow.</em></h1>
+<p data-id="Setiap sudut Lumière Preschool dirancang untuk menghadirkan pengalaman belajar yang hangat, aman, dan bermakna. Anak memiliki ruang untuk bermain, bereksplorasi, membangun pertemanan, dan menemukan hal-hal baru setiap hari." data-en="Every corner of Lumière Preschool is designed to offer warm, safe, and meaningful learning experiences. Children have room to play, explore, build friendships, and discover something new every day.">Setiap sudut Lumière Preschool dirancang untuk menghadirkan pengalaman belajar yang hangat, aman, dan bermakna. Anak memiliki ruang untuk bermain, bereksplorasi, membangun pertemanan, dan menemukan hal-hal baru setiap hari.</p>
+</div>
+</section>
+<section class="school-intro" id="facilities">
+<div class="container">
+<span class="kicker">OUR LEARNING ENVIRONMENT</span>
+<h2>Spaces Made for <em>Little Explorers.</em></h2>
+<p data-id="Lingkungan sekolah menjadi bagian dari proses belajar anak. Kami menghadirkan ruang yang mendorong rasa ingin tahu, kreativitas, interaksi, serta rasa nyaman selama anak menjalani kegiatan sehari-hari." data-en="The school environment is part of each child's learning journey. Our spaces encourage curiosity, creativity, interaction, and a sense of comfort throughout the day.">Lingkungan sekolah menjadi bagian dari proses belajar anak. Kami menghadirkan ruang yang mendorong rasa ingin tahu, kreativitas, interaksi, serta rasa nyaman selama anak menjalani kegiatan sehari-hari.</p>
+</div>
+</section>
+<section class="facilities-section">
+<div class="container facilities-grid">
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-atelier.jpg" alt="Atelier Lumière Preschool"></div><div class="facility-copy"><h3>Art Atelier</h3><p>Ruang bagi anak untuk bereksperimen dengan warna, bentuk, tekstur, dan beragam media seni sebagai cara mengekspresikan gagasan.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-library.jpg" alt="Perpustakaan anak Lumière Preschool"></div><div class="facility-copy"><h3>Little Library</h3><p>Area membaca yang nyaman untuk mengenal buku, menikmati cerita, memperkaya kosakata, dan menumbuhkan kecintaan pada kegiatan membaca.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-piazza.jpg" alt="Piazza atau ruang berkumpul Lumière Preschool"></div><div class="facility-copy"><h3>Piazza</h3><p>Ruang bersama untuk berkumpul, berdiskusi, berbagi hasil karya, dan mengikuti kegiatan komunitas sekolah.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-construction-studio.jpg" alt="Studio konstruksi anak"></div><div class="facility-copy"><h3>Construction Studio</h3><p>Tempat anak membangun dan menguji ide menggunakan balok, bahan rakitan, serta material konstruksi yang aman.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-nature-exploration.jpg" alt="Ruang eksplorasi alam"></div><div class="facility-copy"><h3>Nature Exploration Room</h3><p>Ruang untuk mengamati dan mengeksplorasi benda-benda alam seperti daun, biji, batu, pasir, dan material alami lainnya.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-garden.jpg" alt="Garden Lumière Preschool"></div><div class="facility-copy"><h3>Learning Garden</h3><p>Area luar ruang untuk merawat tanaman, mengamati pertumbuhan, mengenal lingkungan, dan belajar bertanggung jawab terhadap alam.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-classroom.jpg" alt="Ruang kelas Lumière Preschool"></div><div class="facility-copy"><h3>Classroom</h3><p>Ruang belajar yang tertata nyaman dan fleksibel untuk kegiatan individu, kelompok, bermain, serta proyek bersama.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-dining-room.jpg" alt="Ruang makan anak"></div><div class="facility-copy"><h3>Dining Room</h3><p>Ruang makan yang bersih dan nyaman untuk membangun kebiasaan makan bersama, kemandirian, dan etika saat makan.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-kids-restroom.jpg" alt="Toilet anak"></div><div class="facility-copy"><h3>Children's Restroom</h3><p>Toilet yang dirancang agar mudah digunakan anak dengan pendampingan, serta mendukung kebiasaan hidup bersih dan mandiri.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-teachers-room.jpg" alt="Ruang guru"></div><div class="facility-copy"><h3>Teachers' Room</h3><p>Ruang kerja dan koordinasi guru untuk merencanakan kegiatan, berdiskusi, serta mendokumentasikan proses belajar anak.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-parent-waiting-room.jpg" alt="Ruang tunggu orang tua"></div><div class="facility-copy"><h3>Parent Waiting Lounge</h3><p>Area tunggu yang nyaman bagi orang tua saat mengantar, menjemput, atau menunggu kegiatan sekolah selesai.</p></div></article>
+<article class="facility-card"><div class="facility-image"><img src="assets/facility-first-aid-room.jpg" alt="Ruang P3K"></div><div class="facility-copy"><h3>First Aid Room</h3><p>Ruang pertolongan pertama untuk penanganan awal ketika anak membutuhkan perhatian kesehatan selama berada di sekolah.</p></div></article>
+</div>
+</section>
+<section class="gallery-section" id="gallery">
+<div class="container">
+<div class="gallery-heading">
+<span class="kicker">LITTLE MOMENTS, BIG MEMORIES</span>
+<h2>Everyday Moments at <em>Lumière.</em></h2>
+<p data-id="Dari kegiatan sederhana hingga proyek bersama, setiap momen menyimpan cerita tentang proses belajar dan tumbuh anak. Berikut beberapa potret kehidupan di Lumière Preschool." data-en="From simple daily activities to shared projects, every moment holds a story of children's learning and growth. Here are a few glimpses of life at Lumière Preschool.">Dari kegiatan sederhana hingga proyek bersama, setiap momen menyimpan cerita tentang proses belajar dan tumbuh anak. Berikut beberapa potret kehidupan di Lumière Preschool.</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item"><img src="assets/gallery-01.jpg" alt="Kegiatan eksplorasi anak"><div class="gallery-caption">Curious Explorers</div></div>
+<div class="gallery-item"><img src="assets/gallery-02.jpg" alt="Kegiatan seni anak"><div class="gallery-caption">Little Creators</div></div>
+<div class="gallery-item"><img src="assets/gallery-03.jpg" alt="Anak bermain bersama"><div class="gallery-caption">Growing Together</div></div>
+<div class="gallery-item"><img src="assets/gallery-04.jpg" alt="Kegiatan belajar di luar ruang"><div class="gallery-caption">Outdoor Discoveries</div></div>
+<div class="gallery-item"><img src="assets/gallery-05.jpg" alt="Kegiatan proyek kelompok"><div class="gallery-caption">Learning by Doing</div></div>
+<div class="gallery-item"><img src="assets/gallery-06.jpg" alt="Kegiatan membaca bersama"><div class="gallery-caption">Stories &amp; Imagination</div></div>
+</div>
+</div>
+</section>
+<section class="school-note"><div class="container"><div class="school-note-card"><h2>Every Little Moment Matters.</h2><p data-id="Kami percaya pengalaman sehari-hari dapat menjadi bagian penting dari perjalanan tumbuh anak. Dengan lingkungan yang mendukung, anak dapat merasa diterima, dihargai, dan berani mencoba." data-en="We believe everyday experiences can become meaningful parts of a child's growth. In a supportive environment, children can feel welcomed, valued, and confident to try.">Kami percaya pengalaman sehari-hari dapat menjadi bagian penting dari perjalanan tumbuh anak. Dengan lingkungan yang mendukung, anak dapat merasa diterima, dihargai, dan berani mencoba.</p></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-grid">
+<div class="footer-brand-block"><img src="assets/logo-lumiere.png" alt="Lumière Preschool"><p data-en="A joyful place to explore, create, discover, and grow." data-id="Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.">Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.</p></div>
+<div><h3>Explore</h3><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="learning.html">Learning</a><a href="school-life.html">School Life</a></div>
+<div><h3>For Families</h3><a href="parent-info.html">Parent Info</a><a href="admissions.html">PPDB / Admission</a><a href="tuition.html">Tuition &amp; Fees</a></div>
+<div><h3>Contact</h3><p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p><p>0812xxxxxxxx<br>info@lumierepreschool.com</p><p>Senin–Jumat, 07.30–15.00 WIB</p></div>
+</div><div class="container footer-bottom"><span>© <span id="year"></span> Lumière Preschool</span><a href="admin/login.html">Admin Login</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

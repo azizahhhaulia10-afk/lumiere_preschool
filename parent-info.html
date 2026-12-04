@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Informasi untuk keluarga Lumière Preschool.">
+<title>Parent Info | Lumière Preschool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.parent-hero{min-height:350px;padding:85px 20px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(234,244,255,.78),rgba(234,244,255,.78)),url("assets/parent-info-hero.jpg") center/cover no-repeat}.parent-hero .container{max-width:850px;margin:auto}.kicker{color:#2455B5;font-size:14px;font-weight:900;letter-spacing:2px}.parent-hero h1,.parent-heading h2{font-family:Fredoka,sans-serif;color:#26364A}.parent-hero h1{font-size:clamp(38px,6vw,58px);margin:12px 0}.parent-hero h1 em,.parent-heading h2 em{color:#4D83DB}.parent-hero p{max-width:740px;margin:auto;color:#172334;line-height:1.85}.parent-section{padding:70px 0}.parent-section.soft{background:#EAF4FF}.parent-heading{text-align:center;max-width:850px;margin:0 auto 34px}.parent-heading h2{font-size:42px;margin:9px 0 14px}.parent-heading p{color:#52647A;line-height:1.85}.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.info-card,.fee-panel,.fee-summary,.faq-list details{background:#fff;border:1px solid #E1EBF8;border-radius:22px;padding:23px;box-shadow:0 10px 28px rgba(36,85,181,.06)}.info-card h3,.calendar-item h3{font:600 21px Fredoka,sans-serif;color:#26364A;margin:0 0 9px}.info-card p,.info-card li{font-size:14px;line-height:1.75;color:#52647A}.calendar-list{display:grid;gap:14px;max-width:850px;margin:auto}.calendar-item{display:grid;grid-template-columns:105px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid #E1EBF8;border-radius:18px;padding:18px 22px}.calendar-date{background:#EAF4FF;color:#2455B5;border-radius:14px;text-align:center;padding:12px 8px;font:600 16px Fredoka,sans-serif}.calendar-date small{display:block;font:800 11px Nunito,sans-serif}.calendar-item p{margin:0;color:#52647A;font-size:14px;line-height:1.6}.fee-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:start}.fee-panel h3,.fee-summary h3{font:600 23px Fredoka,sans-serif;color:#26364A;margin:0 0 18px}.fee-field{margin-bottom:22px}.fee-field>label{display:block;font-weight:900;color:#26364A;margin-bottom:9px}.fee-field select{width:100%;padding:13px 15px;border:1px solid #C9D9EF;border-radius:12px;background:white;color:#26364A;font:700 15px Nunito,sans-serif}.extra-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.extra-option{display:flex;gap:9px;background:#F5F9FF;border:1px solid #E1EBF8;border-radius:12px;padding:11px;color:#34465B;font-size:14px;font-weight:700}.extra-option input{accent-color:#2455B5}.extra-option small{display:block;color:#2455B5;font-size:11px;font-weight:900;margin-top:3px}.fee-summary{background:#EAF4FF;position:sticky;top:105px}.fee-summary p{font-size:13px;color:#52647A;line-height:1.65}.fee-row,.fee-total{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #D4E3F5;color:#43546A;font-size:14px}.fee-row strong{text-align:right;color:#26364A}.fee-total{border:0;margin-top:8px;color:#2455B5;font-weight:900}.fee-total output{font:600 25px Fredoka,sans-serif}.fee-disclaimer{font-size:12px!important}.faq-list{max-width:900px;margin:auto;display:grid;gap:12px}.faq-list details{padding:17px 20px}.faq-list summary{cursor:pointer;font:600 18px Fredoka,sans-serif;color:#26364A}.faq-list details p{color:#52647A;font-size:14px;line-height:1.8}.parent-note{max-width:900px;margin:auto;text-align:center;background:#F0F6FF;border:1px solid #E2EDFF;border-radius:24px;padding:34px}.parent-note h2{font:600 29px Fredoka,sans-serif;color:#2455B5}.parent-note p{color:#43546A;line-height:1.8}
+@media(max-width:850px){.info-grid{grid-template-columns:repeat(2,1fr)}.fee-layout{grid-template-columns:1fr}.fee-summary{position:static}}@media(max-width:560px){.parent-hero{min-height:320px;padding:65px 20px}.parent-section{padding:50px 0}.parent-heading h2{font-size:34px}.info-grid,.extra-list{grid-template-columns:1fr}.calendar-item{grid-template-columns:78px 1fr;padding:14px}.fee-panel,.fee-summary{padding:20px}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top"><nav class="navbar container" aria-label="Navigasi utama">
+<a class="brand" href="index.html" aria-label="Lumière Preschool - Beranda"><img src="assets/logo-lumiere.png" alt="Logo Lumière Preschool"></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="navLinks">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">About Us <span>⌄</span></button><div class="dropdown-menu"><a href="about.html">Our Profile</a><a href="about.html#vision">Our Vision &amp; Mission</a><a href="about.html#team">Our Educators</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Programs <span>⌄</span></button><div class="dropdown-menu"><a href="programs.html#playgroup">Playgroup</a><a href="programs.html#kindergarten-a">Kindergarten A</a><a href="programs.html#kindergarten-b">Kindergarten B</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">Learning <span>⌄</span></button><div class="dropdown-menu"><a href="learning.html#approach">Learning Approach</a><a href="learning.html#activities">Learning Activities</a><a href="learning.html#schedule">Daily Schedule</a><a href="learning.html#extracurricular">Extracurricular</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="false">School Life <span>⌄</span></button><div class="dropdown-menu"><a href="school-life.html#facilities">Facilities</a><a href="school-life.html#gallery">Gallery</a></div></div>
+<div class="dropdown"><button class="drop-trigger" type="button" aria-expanded="true">Parent Info <span>⌄</span></button><div class="dropdown-menu"><a href="#calendar">School Calendar</a><a href="#guide">Parent Guide</a><a href="#fees">Tuition &amp; Fees</a><a href="#faq">FAQ</a></div></div>
+<a href="contact.html">Contact</a>
+<a href="developer.html">Website Developer</a>
+</div>
+<div class="nav-actions"><button class="language-toggle" id="languageToggle" type="button" aria-label="Ganti bahasa">EN</button><a class="button button-small" href="admissions.html">Apply Now</a></div>
+</nav></header>
+<main>
+<section class="parent-hero"><div class="container"><span class="kicker">A PARTNERSHIP WITH FAMILIES</span><h1>Growing Together, <em>Every Step.</em></h1><p>Informasi yang membantu orang tua mendampingi perjalanan belajar anak di Lumière Preschool, mulai dari agenda sekolah hingga panduan dan biaya pendidikan.</p></div></section>
+<section class="parent-section" id="calendar"><div class="container"><div class="parent-heading"><span class="kicker">IMPORTANT DATES</span><h2>Our School <em>Calendar.</em></h2><p>Catat agenda penting sekolah agar orang tua dapat ikut mempersiapkan setiap pengalaman belajar anak.</p></div><div class="calendar-list">
+<div class="calendar-item"><div class="calendar-date"><small>TERM 1</small>To be set</div><div><h3>First Day of School</h3><p>Tanggal masuk dan kegiatan penyambutan awal tahun ajaran akan diumumkan oleh sekolah.</p></div></div>
+<div class="calendar-item"><div class="calendar-date"><small>TERM 1</small>To be set</div><div><h3>Parent–Teacher Meeting</h3><p>Kesempatan berdiskusi mengenai perkembangan dan pengalaman belajar anak.</p></div></div>
+<div class="calendar-item"><div class="calendar-date"><small>TERM 2</small>To be set</div><div><h3>Learning Exhibition</h3><p>Apresiasi proses belajar dan karya anak bersama keluarga dan komunitas sekolah.</p></div></div>
+<div class="calendar-item"><div class="calendar-date"><small>TERM 3</small>To be set</div><div><h3>End-of-Year Celebration</h3><p>Perayaan perjalanan dan pencapaian anak di akhir tahun ajaran.</p></div></div>
+</div></div></section>
+<section class="parent-section soft" id="guide"><div class="container"><div class="parent-heading"><span class="kicker">A LITTLE GUIDE FOR FAMILIES</span><h2>Parent <em>Guide.</em></h2><p>Panduan singkat agar rutinitas sekolah anak berjalan nyaman, aman, dan menyenangkan.</p></div><div class="info-grid">
+<article class="info-card"><h3>Before School</h3><p>Pastikan anak beristirahat cukup, sarapan, dan membawa perlengkapan pribadi sesuai arahan guru.</p></article>
+<article class="info-card"><h3>Arrival &amp; Pick-up</h3><p>Antar dan jemput anak sesuai jadwal. Informasikan jika ada perubahan penjemput atau keterlambatan.</p></article>
+<article class="info-card"><h3>What to Bring</h3><p>Siapkan pakaian ganti, botol minum, bekal bila diperlukan, dan perlengkapan yang sudah diberi nama.</p></article>
+<article class="info-card"><h3>Health &amp; Safety</h3><p>Sampaikan informasi kondisi anak kepada guru. Anak yang kurang sehat sebaiknya beristirahat di rumah.</p></article>
+<article class="info-card"><h3>Stay Connected</h3><p>Ikuti pengumuman resmi sekolah dan sampaikan pertanyaan melalui saluran komunikasi sekolah.</p></article>
+<article class="info-card"><h3>Learning at Home</h3><p>Dukung rasa ingin tahu anak melalui percakapan, membaca bersama, dan kegiatan sederhana di rumah.</p></article>
+</div></div></section>
+<section class="parent-section" id="fees"><div class="container"><div class="parent-heading"><span class="kicker">A CLEAR VIEW OF SCHOOL FEES</span><h2>Tuition <em>&amp; Fees.</em></h2><p>Pilih kelas dan kegiatan tambahan untuk melihat gambaran biaya pendidikan.</p></div><div class="fee-layout">
+<div class="fee-panel"><h3>Build Your Fee Plan</h3><div class="fee-field"><label for="classChoice">1. Choose a Class</label><select id="classChoice"><option value="1000000">Playgroup</option><option value="1200000" selected>Kindergarten A</option><option value="1300000">Kindergarten B</option></select></div>
+<div class="fee-field"><label for="programChoice">2. Learning Program</label><select id="programChoice"><option>Regular Program</option></select></div>
+<div class="fee-field"><label>3. Choose Extracurricular Activities</label><div class="extra-list">
+<label class="extra-option"><input type="checkbox" value="Art & Craft" data-fee="500000"> Art &amp; Craft <small>Rp500.000 / bulan</small></label><label class="extra-option"><input type="checkbox" value="Music" data-fee="650000"> Music <small>Rp650.000 / bulan</small></label><label class="extra-option"><input type="checkbox" value="Little Athlete" data-fee="750000"> Little Athlete <small>Rp750.000 / bulan</small></label><label class="extra-option"><input type="checkbox" value="English Club" data-fee="800000"> English Club <small>Rp800.000 / bulan</small></label><label class="extra-option"><input type="checkbox" value="Nature Explorer" data-fee="550000"> Nature Explorer <small>Rp550.000 / bulan</small></label><label class="extra-option"><input type="checkbox" value="Storytelling & Drama" data-fee="600000"> Storytelling &amp; Drama <small>Rp600.000 / bulan</small></label>
+</div></div></div>
+<aside class="fee-summary" aria-live="polite"><h3>Your Fee Overview</h3><p>Estimasi berdasarkan kelas yang dipilih. Biaya ekstrakurikuler belum ditambahkan karena nominalnya belum ditetapkan.</p>
+<div class="fee-row"><span>Registration Form</span><strong>Rp300.000</strong></div><div class="fee-row"><span>Enrollment Fee</span><strong>Rp5.000.000</strong></div><div class="fee-row"><span>Monthly Tuition</span><strong id="monthlyFee">Rp1.200.000</strong></div><div class="fee-row"><span>Annual Activity Fee</span><strong>Rp1.000.000</strong></div><div class="fee-row"><span>Selected Class</span><strong id="selectedClass">Kindergarten A</strong></div><div class="fee-row"><span>Selected Extracurricular</span><strong id="selectedExtras">None selected</strong></div><div class="fee-row"><span>Extracurricular Monthly Total</span><strong id="extraTotal">Rp0</strong></div>
+<div class="fee-total"><span>First Payment Estimate*</span><output id="firstPayment">Rp6.500.000</output></div><div class="fee-row"><span>Monthly Total (Tuition + Extras)</span><strong id="monthlyTotal">Rp1.200.000</strong></div><p class="fee-disclaimer">*Pembayaran awal mencakup formulir pendaftaran, uang pangkal, dan SPP bulan pertama. Biaya kegiatan tahunan ditampilkan terpisah. Harga ekstrakurikuler dan detail pembayaran dapat diperbarui setelah ditetapkan sekolah.</p>
+</aside></div></div></section>
+<section class="parent-section soft" id="faq"><div class="container"><div class="parent-heading"><span class="kicker">NEED TO KNOW</span><h2>Frequently Asked <em>Questions.</em></h2><p>Jawaban singkat untuk beberapa hal yang sering ditanyakan orang tua.</p></div><div class="faq-list">
+<details><summary>Bagaimana cara mendaftarkan anak?</summary><p>Orang tua dapat memulai melalui tombol Apply Now dan mengikuti tahapan pendaftaran dari pihak sekolah.</p></details>
+<details><summary>Bagaimana cara memilih kelas yang sesuai?</summary><p>Pilihan kelas terdiri dari Playgroup, Kindergarten A, dan Kindergarten B. Penempatan mengikuti ketentuan usia dan komunikasi dengan sekolah.</p></details>
+<details><summary>Apakah anak harus mengikuti ekstrakurikuler?</summary><p>Ekstrakurikuler merupakan kegiatan tambahan yang dapat dipilih sesuai minat anak dan ketersediaan program.</p></details>
+<details><summary>Bagaimana orang tua mengetahui perkembangan anak?</summary><p>Guru akan membagikan dokumentasi dan informasi perkembangan melalui komunikasi serta pertemuan sekolah.</p></details>
+<details><summary>Apakah kalender sekolah dapat berubah?</summary><p>Agenda dapat mengalami penyesuaian. Orang tua diharapkan mengikuti pengumuman resmi Lumière Preschool.</p></details>
+</div></div></section>
+<section class="parent-section"><div class="container"><div class="parent-note"><h2>Let's Grow Together.</h2><p>Kolaborasi antara sekolah dan keluarga membantu anak merasa didukung, dihargai, dan percaya diri dalam setiap proses belajarnya.</p></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div class="footer-brand-block"><img src="assets/logo-lumiere.png" alt="Lumière Preschool"><p>Tempat menyenangkan untuk bereksplorasi, berkarya, menemukan hal baru, dan bertumbuh.</p></div><div><h3>Explore</h3><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="learning.html">Learning</a><a href="school-life.html">School Life</a></div><div><h3>For Families</h3><a href="parent-info.html">Parent Info</a><a href="admissions.html">PPDB / Admission</a><a href="tuition.html">Tuition &amp; Fees</a></div><div><h3>Contact</h3><p>Gedung O6, FIP UNESA<br>Lidah Wetan, Surabaya</p><p>0812xxxxxxxx<br>info@lumierepreschool.com</p><p>Senin–Jumat, 07.30–15.00 WIB</p></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Lumière Preschool</span><a href="admin/login.html">Admin Login</a></div></footer>
+<script src="script.js"></script><script>
+(()=>{
+ const c=document.getElementById('classChoice');
+ const m=document.getElementById('monthlyFee');
+ const s=document.getElementById('selectedClass');
+ const x=document.getElementById('selectedExtras');
+ const extraTotal=document.getElementById('extraTotal');
+ const monthlyTotal=document.getElementById('monthlyTotal');
+ const firstPayment=document.getElementById('firstPayment');
+ const checks=[...document.querySelectorAll('.extra-list input[type="checkbox"]')];
+ const rp=n=>'Rp'+Number(n).toLocaleString('id-ID');
+ function update(){
+   const tuition=Number(c.value);
+   const className=c.options[c.selectedIndex].text;
+   const chosen=checks.filter(a=>a.checked);
+   const extraSum=chosen.reduce((sum,a)=>sum+Number(a.dataset.fee||0),0);
+   m.textContent=rp(tuition);
+   s.textContent=className;
+   x.textContent=chosen.length?chosen.map(a=>a.value).join(', '):'None selected';
+   extraTotal.textContent=rp(extraSum);
+   monthlyTotal.textContent=rp(tuition+extraSum);
+   firstPayment.textContent=rp(300000+5000000+tuition+extraSum);
+ }
+ c.addEventListener('change',update);
+ checks.forEach(a=>a.addEventListener('change',update));
+ update();
+})();
+</script>
+</body></html>
